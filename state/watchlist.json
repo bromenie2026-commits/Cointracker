@@ -2,9 +2,9 @@
   "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat": {
     "alert_ts": 1795902599.8146071,
     "entry_price_usd": 0.0001513,
-    "last_check": 1795912959.8949223,
-    "last_pct": 52.21,
-    "last_price": 0.0002303,
+    "last_check": 1795914886.0395992,
+    "last_pct": 50.63,
+    "last_price": 0.0002279,
     "max_pct": 127.3,
     "max_pct_at": 1795907537.142741,
     "notified": [
@@ -12,19 +12,19 @@
       50.0,
       100.0
     ],
-    "samples": 10,
+    "samples": 11,
     "symbol": "CEO"
   },
   "fz4TjLRCLStGixFzqNqZqwimvCYzZW2yqXxQfhRpump": {
     "alert_ts": 1795908917.4209428,
     "entry_price_usd": 8.222e-05,
-    "last_check": 1795912959.8949223,
-    "last_pct": 6.06,
-    "last_price": 8.72e-05,
+    "last_check": 1795914886.0395992,
+    "last_pct": 8.32,
+    "last_price": 8.906e-05,
     "max_pct": 17.81,
     "max_pct_at": 1795910147.6223383,
     "notified": [],
-    "samples": 4,
+    "samples": 5,
     "symbol": "NWO"
   }
 }
