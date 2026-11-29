@@ -2,27 +2,27 @@
   "EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod": {
     "alert_ts": 1795950652.7218673,
     "entry_price_usd": 6.661e-05,
-    "last_check": 1795985528.5729773,
-    "last_pct": -63.08,
-    "last_price": 2.459e-05,
+    "last_check": 1795986129.6888468,
+    "last_pct": -63.04,
+    "last_price": 2.462e-05,
     "max_pct": 0.0,
     "max_pct_at": 1795950652.7218673,
     "notified": [],
-    "samples": 20,
+    "samples": 21,
     "symbol": "POD"
   },
   "TH9s3pq2hfKQoRUn3zHYkCrE4wKo2azx5YesRz9pump": {
     "alert_ts": 1795982143.0453532,
     "entry_price_usd": 3.626e-05,
-    "last_check": 1795985528.5729773,
-    "last_pct": -89.65,
-    "last_price": 3.754e-06,
+    "last_check": 1795986129.6888468,
+    "last_pct": -90.09,
+    "last_price": 3.594e-06,
     "max_pct": 32.57,
     "max_pct_at": 1795983139.2391272,
     "notified": [
       30.0
     ],
-    "samples": 3,
+    "samples": 4,
     "symbol": "USAID"
   }
 }
