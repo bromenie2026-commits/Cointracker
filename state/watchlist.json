@@ -2,19 +2,19 @@
   "GfCYBjm53ccUbyyDUqWTQc2idTsjM1EQCPPYUiR3pump": {
     "alert_ts": 1796012861.6361663,
     "entry_price_usd": 7.792e-05,
-    "last_check": 1796013659.1834311,
-    "last_pct": -0.56,
-    "last_price": 7.748e-05,
-    "max_pct": 0.0,
-    "max_pct_at": 1796012861.6361663,
+    "last_check": 1796014260.4634135,
+    "last_pct": 4.34,
+    "last_price": 8.13e-05,
+    "max_pct": 4.34,
+    "max_pct_at": 1796014260.4634135,
     "notified": [],
-    "samples": 2,
+    "samples": 3,
     "symbol": "Cooke"
   },
   "TH9s3pq2hfKQoRUn3zHYkCrE4wKo2azx5YesRz9pump": {
     "alert_ts": 1795982143.0453532,
     "entry_price_usd": 3.626e-05,
-    "last_check": 1796013659.1834311,
+    "last_check": 1796014260.4634135,
     "last_pct": -95.48,
     "last_price": 1.638e-06,
     "max_pct": 32.57,
@@ -22,7 +22,7 @@
     "notified": [
       30.0
     ],
-    "samples": 28,
+    "samples": 29,
     "symbol": "USAID"
   }
 }
