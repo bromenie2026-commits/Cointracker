@@ -2,13 +2,16 @@
   "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat": {
     "alert_ts": 1796127668.7493672,
     "entry_price_usd": 0.0001483,
-    "last_check": 1796137361.9044907,
-    "last_pct": 16.79,
-    "last_price": 0.0001732,
-    "max_pct": 16.79,
-    "max_pct_at": 1796137361.9044907,
-    "notified": [],
-    "samples": 15,
+    "last_check": 1796138026.9674616,
+    "last_pct": 50.98,
+    "last_price": 0.0002239,
+    "max_pct": 50.98,
+    "max_pct_at": 1796138026.9674616,
+    "notified": [
+      30.0,
+      50.0
+    ],
+    "samples": 16,
     "symbol": "CEO"
   }
 }
