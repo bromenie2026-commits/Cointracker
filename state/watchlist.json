@@ -2,13 +2,16 @@
   "5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump": {
     "alert_ts": 1796082311.6416688,
     "entry_price_usd": 4.6e-05,
-    "last_check": 1796087992.823069,
-    "last_pct": 20.33,
-    "last_price": 5.535e-05,
-    "max_pct": 20.33,
-    "max_pct_at": 1796087992.823069,
-    "notified": [],
-    "samples": 9,
+    "last_check": 1796088592.8665514,
+    "last_pct": 53.59,
+    "last_price": 7.065e-05,
+    "max_pct": 53.59,
+    "max_pct_at": 1796088592.8665514,
+    "notified": [
+      30.0,
+      50.0
+    ],
+    "samples": 10,
     "symbol": "EMMA"
   }
 }
