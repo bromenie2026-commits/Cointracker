@@ -2,13 +2,15 @@
   "ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ": {
     "alert_ts": 1796304725.3811083,
     "entry_price_usd": 9.647e-05,
-    "last_check": 1796306389.5378077,
-    "last_pct": 22.53,
-    "last_price": 0.0001182,
-    "max_pct": 24.81,
-    "max_pct_at": 1796305789.2983267,
-    "notified": [],
-    "samples": 3,
+    "last_check": 1796306989.606141,
+    "last_pct": 33.82,
+    "last_price": 0.0001291,
+    "max_pct": 33.82,
+    "max_pct_at": 1796306989.606141,
+    "notified": [
+      30.0
+    ],
+    "samples": 4,
     "symbol": "AI"
   }
 }
