@@ -2,10 +2,13 @@
   "ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ": {
     "alert_ts": 1796304725.3811083,
     "entry_price_usd": 9.647e-05,
-    "max_pct": 0.0,
-    "max_pct_at": 1796304725.3811083,
+    "last_check": 1796305189.2817497,
+    "last_pct": 9.46,
+    "last_price": 0.0001056,
+    "max_pct": 9.46,
+    "max_pct_at": 1796305189.2817497,
     "notified": [],
-    "samples": 0,
+    "samples": 1,
     "symbol": "AI"
   }
 }
