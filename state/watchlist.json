@@ -2,29 +2,29 @@
   "A28Pp7bx9GxAEFTEb9Yn4582f2g1yvXYjaJjrzzpump": {
     "alert_ts": 1796373841.0268044,
     "entry_price_usd": 3.659e-05,
-    "last_check": 1796386279.4566371,
-    "last_pct": 111.37,
-    "last_price": 7.734e-05,
-    "max_pct": 113.91,
-    "max_pct_at": 1796385678.3438091,
+    "last_check": 1796386929.7687576,
+    "last_pct": 114.05,
+    "last_price": 7.832e-05,
+    "max_pct": 114.05,
+    "max_pct_at": 1796386929.7687576,
     "notified": [
       30.0,
       50.0,
       100.0
     ],
-    "samples": 19,
+    "samples": 20,
     "symbol": "Banger"
   },
   "AUjM4bZpYBCSzsT4gLJUHfh61PJ4HnJXhCTenc15pump": {
     "alert_ts": 1796372567.5601842,
     "entry_price_usd": 3.513e-05,
-    "last_check": 1796386279.4566371,
-    "last_pct": -55.57,
-    "last_price": 1.561e-05,
+    "last_check": 1796386929.7687576,
+    "last_pct": -52.43,
+    "last_price": 1.671e-05,
     "max_pct": 0.0,
     "max_pct_at": 1796372567.5601842,
     "notified": [],
-    "samples": 21,
+    "samples": 22,
     "symbol": "SUZY"
   }
 }
