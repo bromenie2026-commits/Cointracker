@@ -2,27 +2,27 @@
   "6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ": {
     "alert_ts": 1796515490.8342667,
     "entry_price_usd": 7.658e-05,
-    "last_check": 1796539788.5657272,
-    "last_pct": 4.53,
-    "last_price": 8.005e-05,
+    "last_check": 1796540389.6794298,
+    "last_pct": -3.24,
+    "last_price": 7.41e-05,
     "max_pct": 44.82,
     "max_pct_at": 1796533020.8921776,
     "notified": [
       30.0
     ],
-    "samples": 38,
+    "samples": 39,
     "symbol": "LPQC"
   },
   "CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump": {
     "alert_ts": 1796534592.3141959,
     "entry_price_usd": 2.57e-05,
-    "last_check": 1796539788.5657272,
+    "last_check": 1796540389.6794298,
     "last_pct": 7.39,
     "last_price": 2.76e-05,
     "max_pct": 14.05,
     "max_pct_at": 1796536943.6444483,
     "notified": [],
-    "samples": 8,
+    "samples": 9,
     "symbol": "POLYBEAR"
   }
 }
