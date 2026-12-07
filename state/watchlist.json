@@ -2,25 +2,25 @@
   "7suRCkLB9X1Z6UY6EKsHp5vnobZ5zrsiUkq9xtNopump": {
     "alert_ts": 1796661071.2647622,
     "entry_price_usd": 7.604e-05,
-    "last_check": 1796664770.1395996,
-    "last_pct": -79.55,
-    "last_price": 1.555e-05,
+    "last_check": 1796665371.262172,
+    "last_pct": -79.48,
+    "last_price": 1.56e-05,
     "max_pct": 3.2,
     "max_pct_at": 1796661329.7078695,
     "notified": [],
-    "samples": 6,
+    "samples": 7,
     "symbol": "INCARNA"
   },
   "FL5YCLMoDVeA92FdanbvJRUJNzU9n7qVEezbngWDpump": {
     "alert_ts": 1796662338.2874432,
     "entry_price_usd": 9.863e-05,
-    "last_check": 1796664770.1395996,
-    "last_pct": 10.11,
-    "last_price": 0.0001086,
-    "max_pct": 10.11,
-    "max_pct_at": 1796664770.1395996,
+    "last_check": 1796665371.262172,
+    "last_pct": 10.41,
+    "last_price": 0.0001089,
+    "max_pct": 10.41,
+    "max_pct_at": 1796665371.262172,
     "notified": [],
-    "samples": 4,
+    "samples": 5,
     "symbol": "LOR"
   }
 }
