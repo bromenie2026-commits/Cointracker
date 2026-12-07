@@ -2,10 +2,13 @@
   "7suRCkLB9X1Z6UY6EKsHp5vnobZ5zrsiUkq9xtNopump": {
     "alert_ts": 1796661071.2647622,
     "entry_price_usd": 7.604e-05,
-    "max_pct": 0.0,
-    "max_pct_at": 1796661071.2647622,
+    "last_check": 1796661329.7078695,
+    "last_pct": 3.2,
+    "last_price": 7.847e-05,
+    "max_pct": 3.2,
+    "max_pct_at": 1796661329.7078695,
     "notified": [],
-    "samples": 0,
+    "samples": 1,
     "symbol": "INCARNA"
   }
 }
