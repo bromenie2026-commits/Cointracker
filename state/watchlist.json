@@ -2,22 +2,25 @@
   "DRm6AZTc1j9fH3msuD7uwP5JauH9ivvfezTf89Fy5WV4": {
     "alert_ts": 1796755653.4538808,
     "entry_price_usd": 3.781e-05,
+    "last_check": 1796756137.1236968,
+    "last_pct": -38.61,
+    "last_price": 2.321e-05,
     "max_pct": 0.0,
     "max_pct_at": 1796755653.4538808,
     "notified": [],
-    "samples": 0,
+    "samples": 1,
     "symbol": "ECCHI"
   },
   "H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF": {
     "alert_ts": 1796754383.3602,
     "entry_price_usd": 0.0001537,
-    "last_check": 1796755537.1035528,
-    "last_pct": -6.64,
-    "last_price": 0.0001435,
-    "max_pct": 0.0,
-    "max_pct_at": 1796754383.3602,
+    "last_check": 1796756137.1236968,
+    "last_pct": 4.36,
+    "last_price": 0.0001604,
+    "max_pct": 4.36,
+    "max_pct_at": 1796756137.1236968,
     "notified": [],
-    "samples": 2,
+    "samples": 3,
     "symbol": "URANUS"
   }
 }
