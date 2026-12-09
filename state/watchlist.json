@@ -2,22 +2,25 @@
   "7yFs9vnakgweuHAxhpBVFwuCAinBhodeqtf4thn1Lean": {
     "alert_ts": 1796829741.2317276,
     "entry_price_usd": 2.265e-05,
+    "last_check": 1796830333.5288548,
+    "last_pct": -9.89,
+    "last_price": 2.041e-05,
     "max_pct": 0.0,
     "max_pct_at": 1796829741.2317276,
     "notified": [],
-    "samples": 0,
+    "samples": 1,
     "symbol": "LEANPAD"
   },
   "H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF": {
     "alert_ts": 1796817909.3653884,
     "entry_price_usd": 0.0001538,
-    "last_check": 1796829333.5459259,
-    "last_pct": -54.36,
-    "last_price": 7.019e-05,
+    "last_check": 1796830333.5288548,
+    "last_pct": -62.98,
+    "last_price": 5.693e-05,
     "max_pct": 6.11,
     "max_pct_at": 1796820207.1686807,
     "notified": [],
-    "samples": 18,
+    "samples": 19,
     "symbol": "URANUS"
   }
 }
