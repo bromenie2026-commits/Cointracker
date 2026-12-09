@@ -2,34 +2,37 @@
   "7yFs9vnakgweuHAxhpBVFwuCAinBhodeqtf4thn1Lean": {
     "alert_ts": 1796829741.2317276,
     "entry_price_usd": 2.265e-05,
-    "last_check": 1796833339.447749,
-    "last_pct": -22.21,
-    "last_price": 1.762e-05,
+    "last_check": 1796834336.0973606,
+    "last_pct": -42.3,
+    "last_price": 1.307e-05,
     "max_pct": 3.05,
     "max_pct_at": 1796832136.9898815,
     "notified": [],
-    "samples": 6,
+    "samples": 7,
     "symbol": "LEANPAD"
   },
   "EhdUhWkzipLGxoKChwyWhDpPUvqAqfMoN7R7UinViYfK": {
     "alert_ts": 1796833700.9161503,
     "entry_price_usd": 6.283e-05,
+    "last_check": 1796834336.0973606,
+    "last_pct": -11.0,
+    "last_price": 5.592e-05,
     "max_pct": 0.0,
     "max_pct_at": 1796833700.9161503,
     "notified": [],
-    "samples": 0,
+    "samples": 1,
     "symbol": "ORANGE"
   },
   "H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF": {
     "alert_ts": 1796817909.3653884,
     "entry_price_usd": 0.0001538,
-    "last_check": 1796833339.447749,
-    "last_pct": -70.19,
-    "last_price": 4.585e-05,
+    "last_check": 1796834336.0973606,
+    "last_pct": -79.08,
+    "last_price": 3.217e-05,
     "max_pct": 6.11,
     "max_pct_at": 1796820207.1686807,
     "notified": [],
-    "samples": 24,
+    "samples": 25,
     "symbol": "URANUS"
   }
 }
