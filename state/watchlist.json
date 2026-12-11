@@ -2,15 +2,16 @@
   "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc": {
     "alert_ts": 1796986144.7682774,
     "entry_price_usd": 5.983e-05,
-    "last_check": 1796989487.4731715,
-    "last_pct": 47.17,
-    "last_price": 8.805e-05,
-    "max_pct": 47.17,
-    "max_pct_at": 1796989487.4731715,
+    "last_check": 1796990163.778408,
+    "last_pct": 53.37,
+    "last_price": 9.176e-05,
+    "max_pct": 53.37,
+    "max_pct_at": 1796990163.778408,
     "notified": [
-      30.0
+      30.0,
+      50.0
     ],
-    "samples": 5,
+    "samples": 6,
     "symbol": "PUNCH"
   }
 }
