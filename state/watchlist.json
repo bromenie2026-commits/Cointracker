@@ -2,25 +2,27 @@
   "2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH": {
     "alert_ts": 1797145416.605578,
     "entry_price_usd": 8.753e-05,
-    "last_check": 1797156274.5133543,
-    "last_pct": -27.84,
-    "last_price": 6.316e-05,
+    "last_check": 1797156875.6328928,
+    "last_pct": -21.97,
+    "last_price": 6.83e-05,
     "max_pct": 0.0,
     "max_pct_at": 1797145416.605578,
     "notified": [],
-    "samples": 17,
+    "samples": 18,
     "symbol": "METH"
   },
   "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc": {
     "alert_ts": 1797155885.854396,
     "entry_price_usd": 9.078e-05,
-    "last_check": 1797156274.5133543,
-    "last_pct": 26.57,
-    "last_price": 0.0001149,
-    "max_pct": 26.57,
-    "max_pct_at": 1797156274.5133543,
-    "notified": [],
-    "samples": 1,
+    "last_check": 1797156875.6328928,
+    "last_pct": 33.51,
+    "last_price": 0.0001212,
+    "max_pct": 33.51,
+    "max_pct_at": 1797156875.6328928,
+    "notified": [
+      30.0
+    ],
+    "samples": 2,
     "symbol": "PUNCH"
   }
 }
