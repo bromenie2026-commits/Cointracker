@@ -2,42 +2,43 @@
   "4TXCFmW6aKoRmjzmKEeyd1iarqymngoxd1sxaPENFKNL": {
     "alert_ts": 1797244521.427443,
     "entry_price_usd": 2.299e-05,
-    "last_check": 1797256258.0986109,
-    "last_pct": -14.83,
-    "last_price": 1.958e-05,
+    "last_check": 1797257022.7736564,
+    "last_pct": -10.53,
+    "last_price": 2.057e-05,
     "max_pct": 36.45,
     "max_pct_at": 1797250201.3781328,
     "notified": [
       30.0
     ],
-    "samples": 18,
+    "samples": 19,
     "symbol": "KNEL"
   },
   "BTMoS9bQfNitPpZQkBrLW4Njd4G3GW7ESZyA7cxnETCH": {
     "alert_ts": 1797256143.6092658,
     "entry_price_usd": 2.449e-05,
-    "last_check": 1797256258.0986109,
-    "last_pct": 71.5,
-    "last_price": 4.2e-05,
-    "max_pct": 71.5,
-    "max_pct_at": 1797256258.0986109,
+    "last_check": 1797257022.7736564,
+    "last_pct": 160.76,
+    "last_price": 6.386e-05,
+    "max_pct": 160.76,
+    "max_pct_at": 1797257022.7736564,
     "notified": [
       30.0,
-      50.0
+      50.0,
+      100.0
     ],
-    "samples": 1,
+    "samples": 2,
     "symbol": "ORDYNALS"
   },
   "Pur3zaoTFPH91Lh1v4CN8aprCrqkPH9G7nwipCNYJYr": {
     "alert_ts": 1797219402.0909615,
     "entry_price_usd": 5.877e-05,
-    "last_check": 1797256258.0986109,
+    "last_check": 1797257022.7736564,
     "last_pct": -3.32,
     "last_price": 5.682e-05,
     "max_pct": 0.0,
     "max_pct_at": 1797219402.0909615,
     "notified": [],
-    "samples": 20,
+    "samples": 21,
     "symbol": "PWT"
   }
 }
