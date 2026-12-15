@@ -1,34 +1,34 @@
 NARRATIEF-TEST — doen munten die op het nieuws inspelen het beter?
 ======================================================================
-Gemaakt   : 07-12-2026 18:53 UTC
-Munten    : 25581 met bekende uitkomst, sinds 21-08
-Wikipedia : 112 dagen opgehaald (17-08 t/m 06-12), Engels + Nederlands
+Gemaakt   : 15-12-2026 01:05 UTC
+Munten    : 25987 met bekende uitkomst, sinds 21-08
+Wikipedia : 116 dagen opgehaald (17-08 t/m 10-12), Engels + Nederlands
 Match     : een woord uit naam/symbool staat in een top-artikel op de lanceerdag of de dag ervoor
-            3872 munten matchen (top 1000), 1698 in de strenge variant (top 200)
+            3946 munten matchen (top 1000), 1726 in de strenge variant (top 200)
 
 MATCH MET WIKIPEDIA (top 1000)
 ----------------------------------------------------------------------
-Alle munten  (n=25581)
-  ooit 2x :   3872 met match:   3.5%  |   21709 zonder:   4.1%  |  p = 0.109
-  ooit 10x:   3872 met match:   0.7%  |   21709 zonder:   0.9%  |  p = 0.216
-Door de harde filters  (n=4249)
-  ooit 2x :    642 met match:   5.9%  |    3607 zonder:   7.5%  |  p = 0.161
-  ooit 10x:    642 met match:   1.2%  |    3607 zonder:   1.6%  |  p = 0.725
-Gemaild  (n=1665)
-  ooit 2x :    224 met match:  13.4%  |    1441 zonder:  18.1%  |  p = 0.089
-  ooit 10x:    224 met match:   3.6%  |    1441 zonder:   4.9%  |  p = 0.497
+Alle munten  (n=25987)
+  ooit 2x :   3946 met match:   3.5%  |   22041 zonder:   4.1%  |  p = 0.094
+  ooit 10x:   3946 met match:   0.7%  |   22041 zonder:   0.9%  |  p = 0.257
+Door de harde filters  (n=4317)
+  ooit 2x :    652 met match:   5.8%  |    3665 zonder:   7.5%  |  p = 0.140
+  ooit 10x:    652 met match:   1.2%  |    3665 zonder:   1.6%  |  p = 0.605
+Gemaild  (n=1683)
+  ooit 2x :    229 met match:  13.1%  |    1454 zonder:  18.2%  |  p = 0.062
+  ooit 10x:    229 met match:   3.5%  |    1454 zonder:   4.8%  |  p = 0.498
 
 MATCH MET WIKIPEDIA (top 200, alleen echte uitschieters)
 ----------------------------------------------------------------------
-Alle munten  (n=25581)
-  ooit 2x :   1698 met match:   3.7%  |   23883 zonder:   4.0%  |  p = 0.564
-  ooit 10x:   1698 met match:   0.7%  |   23883 zonder:   0.9%  |  p = 0.679
-Door de harde filters  (n=4249)
-  ooit 2x :    287 met match:   4.9%  |    3962 zonder:   7.5%  |  p = 0.125
-  ooit 10x:    287 met match:   0.7%  |    3962 zonder:   1.6%  |  p = 0.321
-Gemaild  (n=1665)
-  ooit 2x :    101 met match:  10.9%  |    1564 zonder:  17.9%  |  p = 0.079
-  ooit 10x:    101 met match:   1.0%  |    1564 zonder:   4.9%  |  p = 0.085
+Alle munten  (n=25987)
+  ooit 2x :   1726 met match:   3.7%  |   24261 zonder:   4.0%  |  p = 0.485
+  ooit 10x:   1726 met match:   0.8%  |   24261 zonder:   0.9%  |  p = 0.786
+Door de harde filters  (n=4317)
+  ooit 2x :    293 met match:   4.8%  |    4024 zonder:   7.5%  |  p = 0.102
+  ooit 10x:    293 met match:   0.7%  |    4024 zonder:   1.6%  |  p = 0.321
+Gemaild  (n=1683)
+  ooit 2x :    102 met match:  10.8%  |    1581 zonder:  17.9%  |  p = 0.079
+  ooit 10x:    102 met match:   1.0%  |    1581 zonder:   4.9%  |  p = 0.085
 
 VOORBEELDEN — klopt de match? (hoogste stijgers met een match)
 ----------------------------------------------------------------------
@@ -36,13 +36,14 @@ VOORBEELDEN — klopt de match? (hoogste stijgers met een match)
   TIGRINO         340.2x  'tilcayo' in Tilcayo_tiger_cat (#8, en)
   TAPG            143.4x  'girl' in Crew_Girl (#182, en)
   KIKE            136.1x  'tyson' in Neil_deGrasse_Tyson (#744, en)
-  ELON            133.3x  'musk' in Elon_Musk (#187, en)
+  ELON            133.3x  'elon' in Elon_Musk (#187, en)
   jeff             68.4x  'jeff' in Jeff_Bezos (#84, en)
   PUMP             66.3x  'trump' in Donald_Trump (#67, nl)
+  Rings            61.8x  'rings' in The_Lord_of_the_Rings:_The_Rings_of_Powe (#453, en)
   ROCK             58.7x  'rock' in Chris_Rock (#788, en)
   women            56.1x  'women' in 2026_Women's_FIH_Hockey_World_Cup (#56, en)
-  Rings            49.1x  'rings' in The_Lord_of_the_Rings:_The_Rings_of_Powe (#453, en)
   SI276            42.9x  'intelligence' in Artificial_intelligence (#246, en)
+  DOOMSDAY         35.1x  'avengers' in Avengers:_Doomsday (#48, en)
   JEANCOIN         30.0x  'jean' in Jean-Marie_Pfaff (#177, nl)
   Steve            23.0x  'steve' in Steve_Aoki (#373, en)
   AGI              21.5x  'intelligence' in Artificial_intelligence (#359, en)
@@ -56,7 +57,6 @@ VOORBEELDEN — klopt de match? (hoogste stijgers met een match)
   Chinese          11.3x  'chinese' in Chinese_Muur (#884, nl)
   SDR              11.0x  'space' in World_Space_Week (#43, en)
   SI               10.8x  'intelligence' in Artificial_intelligence (#156, en)
-  KILLER           10.7x  'killer' in A_Bona_Fide_Killer (#863, en)
 
 Lezen: kijk eerst naar de voorbeelden. Zijn dat echte nieuwsmunten, of
 toevallige woordovereenkomsten? Pas als de matches kloppen, zeggen de
