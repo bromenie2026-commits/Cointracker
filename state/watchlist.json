@@ -2,25 +2,25 @@
   "8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump": {
     "alert_ts": 1797397678.5303063,
     "entry_price_usd": 0.0001609,
-    "last_check": 1797402206.914105,
-    "last_pct": -16.53,
-    "last_price": 0.0001343,
+    "last_check": 1797402889.4044256,
+    "last_pct": -14.85,
+    "last_price": 0.000137,
     "max_pct": 2.8,
     "max_pct_at": 1797399904.7295563,
     "notified": [],
-    "samples": 7,
+    "samples": 8,
     "symbol": "wifmas"
   },
   "FfyvE49zLkAHTu6ENVBzKDykBr8tQija34JeKvjapump": {
     "alert_ts": 1797392438.9454584,
     "entry_price_usd": 4.228e-05,
-    "last_check": 1797402206.914105,
-    "last_pct": -17.22,
-    "last_price": 3.5e-05,
+    "last_check": 1797402889.4044256,
+    "last_pct": -18.52,
+    "last_price": 3.445e-05,
     "max_pct": 0.0,
     "max_pct_at": 1797392438.9454584,
     "notified": [],
-    "samples": 15,
+    "samples": 16,
     "symbol": "2027"
   }
 }
