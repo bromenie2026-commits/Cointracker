@@ -2,46 +2,37 @@
   "8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump": {
     "alert_ts": 1797397678.5303063,
     "entry_price_usd": 0.0001609,
-    "last_check": 1797435321.9521031,
-    "last_pct": -45.07,
-    "last_price": 8.838e-05,
+    "last_check": 1797435941.3322587,
+    "last_pct": -43.56,
+    "last_price": 9.082e-05,
     "max_pct": 4.47,
     "max_pct_at": 1797403490.5216002,
     "notified": [],
-    "samples": 24,
+    "samples": 25,
     "symbol": "wifmas"
   },
   "8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump": {
     "alert_ts": 1797434228.049394,
     "entry_price_usd": 0.000124,
-    "last_check": 1797435321.9521031,
-    "last_pct": -12.26,
-    "last_price": 0.0001088,
+    "last_check": 1797435941.3322587,
+    "last_pct": -20.0,
+    "last_price": 9.92e-05,
     "max_pct": 0.0,
     "max_pct_at": 1797434228.049394,
     "notified": [],
-    "samples": 2,
+    "samples": 3,
     "symbol": "TETSUO"
   },
   "BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump": {
     "alert_ts": 1797435496.187653,
     "entry_price_usd": 0.0001574,
+    "last_check": 1797435941.3322587,
+    "last_pct": -3.05,
+    "last_price": 0.0001526,
     "max_pct": 0.0,
     "max_pct_at": 1797435496.187653,
     "notified": [],
-    "samples": 0,
+    "samples": 1,
     "symbol": "QUOTA"
-  },
-  "FfyvE49zLkAHTu6ENVBzKDykBr8tQija34JeKvjapump": {
-    "alert_ts": 1797392438.9454584,
-    "entry_price_usd": 4.228e-05,
-    "last_check": 1797435321.9521031,
-    "last_pct": 6.43,
-    "last_price": 4.5e-05,
-    "max_pct": 26.54,
-    "max_pct_at": 1797433483.7062604,
-    "notified": [],
-    "samples": 32,
-    "symbol": "2027"
   }
 }
