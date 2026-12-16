@@ -2,40 +2,40 @@
   "8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump": {
     "alert_ts": 1797434228.049394,
     "entry_price_usd": 0.000124,
-    "last_check": 1797442683.8489306,
-    "last_pct": -6.13,
-    "last_price": 0.0001164,
+    "last_check": 1797443384.3632588,
+    "last_pct": -22.4,
+    "last_price": 9.622e-05,
     "max_pct": 52.66,
     "max_pct_at": 1797441411.618414,
     "notified": [
       30.0,
       50.0
     ],
-    "samples": 13,
+    "samples": 14,
     "symbol": "TETSUO"
   },
   "BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump": {
     "alert_ts": 1797435496.187653,
     "entry_price_usd": 0.0001574,
-    "last_check": 1797442683.8489306,
-    "last_pct": 25.35,
-    "last_price": 0.0001973,
+    "last_check": 1797443384.3632588,
+    "last_pct": 23.44,
+    "last_price": 0.0001943,
     "max_pct": 26.3,
     "max_pct_at": 1797442081.6344237,
     "notified": [],
-    "samples": 11,
+    "samples": 12,
     "symbol": "QUOTA"
   },
   "DGNqUqWshGKqxXaQ6cxS7gvDDSTUwpesKa1dbaCwZkht": {
     "alert_ts": 1797438088.8270416,
     "entry_price_usd": 7.11e-05,
-    "last_check": 1797442683.8489306,
-    "last_pct": -49.89,
-    "last_price": 3.563e-05,
+    "last_check": 1797443384.3632588,
+    "last_pct": -49.65,
+    "last_price": 3.58e-05,
     "max_pct": 0.0,
     "max_pct_at": 1797438088.8270416,
     "notified": [],
-    "samples": 7,
+    "samples": 8,
     "symbol": "MUSK"
   }
 }
