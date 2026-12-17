@@ -2,28 +2,28 @@
   "38g8dcuzVFdoKNm61HVjnJp1KTb1mwewQ7sDrsfUETCH": {
     "alert_ts": 1797502279.9385533,
     "entry_price_usd": 7.081e-05,
-    "last_check": 1797510674.8734105,
-    "last_pct": -33.5,
-    "last_price": 4.709e-05,
+    "last_check": 1797511380.130099,
+    "last_pct": -41.99,
+    "last_price": 4.108e-05,
     "max_pct": 0.9,
     "max_pct_at": 1797506565.2592113,
     "notified": [],
-    "samples": 13,
+    "samples": 14,
     "symbol": "ORDOK"
   },
   "4ABYVsSbLq7gHLVo7xtDnqF9HG2bXFYPELytMCzbpump": {
     "alert_ts": 1797470923.7746038,
     "entry_price_usd": 4.757e-05,
-    "last_check": 1797510674.8734105,
-    "last_pct": 61.8,
-    "last_price": 7.697e-05,
+    "last_check": 1797511380.130099,
+    "last_pct": 60.58,
+    "last_price": 7.639e-05,
     "max_pct": 98.68,
     "max_pct_at": 1797509380.267168,
     "notified": [
       30.0,
       50.0
     ],
-    "samples": 57,
+    "samples": 58,
     "symbol": "PQC"
   }
 }
