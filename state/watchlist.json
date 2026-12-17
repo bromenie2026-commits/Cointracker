@@ -2,57 +2,61 @@
   "2XqwB3aRq5TRjresmz44fLHw3J17x2Tnf2XKMLcc8rpk": {
     "alert_ts": 1797542377.4346123,
     "entry_price_usd": 2.401e-05,
-    "last_check": 1797543497.336139,
-    "last_pct": 717.99,
-    "last_price": 0.0001964,
-    "max_pct": 718.83,
-    "max_pct_at": 1797542893.983478,
+    "last_check": 1797544100.6831386,
+    "last_pct": 730.9,
+    "last_price": 0.0001995,
+    "max_pct": 730.9,
+    "max_pct_at": 1797544100.6831386,
     "notified": [
       30.0,
       50.0,
       100.0
     ],
-    "samples": 2,
+    "samples": 3,
     "symbol": "SABRINA"
   },
   "38g8dcuzVFdoKNm61HVjnJp1KTb1mwewQ7sDrsfUETCH": {
     "alert_ts": 1797502279.9385533,
     "entry_price_usd": 7.081e-05,
-    "last_check": 1797543497.336139,
-    "last_pct": -81.97,
-    "last_price": 1.277e-05,
+    "last_check": 1797544100.6831386,
+    "last_pct": -81.02,
+    "last_price": 1.344e-05,
     "max_pct": 0.9,
     "max_pct_at": 1797506565.2592113,
     "notified": [],
-    "samples": 56,
+    "samples": 57,
     "symbol": "ORDOK"
   },
   "6yQ8NDLdX7rgeVWakBngvwnmSNM7oFqkebSUfqsaBp3": {
     "alert_ts": 1797542389.3727293,
     "entry_price_usd": 2.25e-05,
-    "last_check": 1797543497.336139,
-    "last_pct": 605.78,
-    "last_price": 0.0001588,
-    "max_pct": 606.67,
-    "max_pct_at": 1797542893.983478,
+    "last_check": 1797544100.6831386,
+    "last_pct": 666.67,
+    "last_price": 0.0001725,
+    "max_pct": 666.67,
+    "max_pct_at": 1797544100.6831386,
     "notified": [
       30.0,
       50.0,
       100.0
     ],
-    "samples": 2,
+    "samples": 3,
     "symbol": "FAKE"
   },
   "EYEtN5XiTr65cEevKDCDciJY3Fi6PikeoKgrkTfLeBhg": {
     "alert_ts": 1797534630.0844297,
     "entry_price_usd": 0.0001079,
-    "last_check": 1797543497.336139,
-    "last_pct": -16.34,
-    "last_price": 9.027e-05,
-    "max_pct": 6.39,
-    "max_pct_at": 1797534691.048605,
-    "notified": [],
-    "samples": 15,
+    "last_check": 1797544100.6831386,
+    "last_pct": 179.8,
+    "last_price": 0.0003019,
+    "max_pct": 179.8,
+    "max_pct_at": 1797544100.6831386,
+    "notified": [
+      30.0,
+      50.0,
+      100.0
+    ],
+    "samples": 16,
     "symbol": "SI"
   }
 }
