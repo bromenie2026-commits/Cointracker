@@ -2,19 +2,19 @@
   "4ABYVsSbLq7gHLVo7xtDnqF9HG2bXFYPELytMCzbpump": {
     "alert_ts": 1797470923.7746038,
     "entry_price_usd": 4.757e-05,
-    "last_check": 1797482709.2607963,
-    "last_pct": -39.82,
-    "last_price": 2.863e-05,
+    "last_check": 1797483310.3961165,
+    "last_pct": -29.68,
+    "last_price": 3.345e-05,
     "max_pct": 0.0,
     "max_pct_at": 1797470923.7746038,
     "notified": [],
-    "samples": 19,
+    "samples": 20,
     "symbol": "PQC"
   },
   "CWxtrJCpjYvXEfRrKcAoCH5EckuEtaJ7taqMXP6gM53S": {
     "alert_ts": 1797464289.7441592,
     "entry_price_usd": 6.849e-05,
-    "last_check": 1797482709.2607963,
+    "last_check": 1797483310.3961165,
     "last_pct": 19.35,
     "last_price": 8.174e-05,
     "max_pct": 60.75,
@@ -23,7 +23,7 @@
       30.0,
       50.0
     ],
-    "samples": 29,
+    "samples": 30,
     "symbol": "Memeland"
   }
 }
