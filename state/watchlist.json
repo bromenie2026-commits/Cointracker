@@ -2,36 +2,36 @@
   "4ABYVsSbLq7gHLVo7xtDnqF9HG2bXFYPELytMCzbpump": {
     "alert_ts": 1797470923.7746038,
     "entry_price_usd": 4.757e-05,
-    "last_check": 1797471931.1808147,
-    "last_pct": -44.1,
-    "last_price": 2.659e-05,
+    "last_check": 1797472928.113932,
+    "last_pct": -20.96,
+    "last_price": 3.76e-05,
     "max_pct": 0.0,
     "max_pct_at": 1797470923.7746038,
     "notified": [],
-    "samples": 2,
+    "samples": 3,
     "symbol": "PQC"
   },
   "8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump": {
     "alert_ts": 1797434228.049394,
     "entry_price_usd": 0.000124,
-    "last_check": 1797471931.1808147,
-    "last_pct": -1.94,
-    "last_price": 0.0001216,
+    "last_check": 1797472928.113932,
+    "last_pct": -0.4,
+    "last_price": 0.0001235,
     "max_pct": 52.66,
     "max_pct_at": 1797441411.618414,
     "notified": [
       30.0,
       50.0
     ],
-    "samples": 44,
+    "samples": 45,
     "symbol": "TETSUO"
   },
   "BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump": {
     "alert_ts": 1797435496.187653,
     "entry_price_usd": 0.0001574,
-    "last_check": 1797471931.1808147,
-    "last_pct": 88.37,
-    "last_price": 0.0002965,
+    "last_check": 1797472928.113932,
+    "last_pct": 117.15,
+    "last_price": 0.0003418,
     "max_pct": 150.0,
     "max_pct_at": 1797450038.6309085,
     "notified": [
@@ -39,34 +39,34 @@
       50.0,
       100.0
     ],
-    "samples": 42,
+    "samples": 43,
     "symbol": "QUOTA"
   },
   "CWxtrJCpjYvXEfRrKcAoCH5EckuEtaJ7taqMXP6gM53S": {
     "alert_ts": 1797464289.7441592,
     "entry_price_usd": 6.849e-05,
-    "last_check": 1797471931.1808147,
-    "last_pct": 27.97,
-    "last_price": 8.765e-05,
+    "last_check": 1797472928.113932,
+    "last_pct": 31.65,
+    "last_price": 9.017e-05,
     "max_pct": 60.75,
     "max_pct_at": 1797466710.1163223,
     "notified": [
       30.0,
       50.0
     ],
-    "samples": 12,
+    "samples": 13,
     "symbol": "Memeland"
   },
   "DGNqUqWshGKqxXaQ6cxS7gvDDSTUwpesKa1dbaCwZkht": {
     "alert_ts": 1797438088.8270416,
     "entry_price_usd": 7.11e-05,
-    "last_check": 1797471931.1808147,
+    "last_check": 1797472928.113932,
     "last_pct": -89.6,
     "last_price": 7.394e-06,
     "max_pct": 0.0,
     "max_pct_at": 1797438088.8270416,
     "notified": [],
-    "samples": 38,
+    "samples": 39,
     "symbol": "MUSK"
   }
 }
