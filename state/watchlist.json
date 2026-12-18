@@ -2,9 +2,9 @@
   "2XqwB3aRq5TRjresmz44fLHw3J17x2Tnf2XKMLcc8rpk": {
     "alert_ts": 1797542377.4346123,
     "entry_price_usd": 2.401e-05,
-    "last_check": 1797583357.570422,
-    "last_pct": 604.29,
-    "last_price": 0.0001691,
+    "last_check": 1797583958.6858084,
+    "last_pct": 605.96,
+    "last_price": 0.0001695,
     "max_pct": 730.9,
     "max_pct_at": 1797544100.6831386,
     "notified": [
@@ -12,15 +12,15 @@
       50.0,
       100.0
     ],
-    "samples": 64,
+    "samples": 65,
     "symbol": "SABRINA"
   },
   "6yQ8NDLdX7rgeVWakBngvwnmSNM7oFqkebSUfqsaBp3": {
     "alert_ts": 1797542389.3727293,
     "entry_price_usd": 2.25e-05,
-    "last_check": 1797583357.570422,
-    "last_pct": 648.89,
-    "last_price": 0.0001685,
+    "last_check": 1797583958.6858084,
+    "last_pct": 652.89,
+    "last_price": 0.0001694,
     "max_pct": 672.89,
     "max_pct_at": 1797544704.0034242,
     "notified": [
@@ -28,16 +28,19 @@
       50.0,
       100.0
     ],
-    "samples": 64,
+    "samples": 65,
     "symbol": "FAKE"
   },
   "EYEtN5XiTr65cEevKDCDciJY3Fi6PikeoKgrkTfLeBhg": {
     "alert_ts": 1797583505.925946,
     "entry_price_usd": 0.0001589,
-    "max_pct": 0.0,
-    "max_pct_at": 1797583505.925946,
+    "last_check": 1797583958.6858084,
+    "last_pct": 0.57,
+    "last_price": 0.0001598,
+    "max_pct": 0.57,
+    "max_pct_at": 1797583958.6858084,
     "notified": [],
-    "samples": 0,
+    "samples": 1,
     "symbol": "SI"
   }
 }
