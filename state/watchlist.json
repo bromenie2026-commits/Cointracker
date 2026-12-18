@@ -1,46 +1,14 @@
 {
-  "2XqwB3aRq5TRjresmz44fLHw3J17x2Tnf2XKMLcc8rpk": {
-    "alert_ts": 1797542377.4346123,
-    "entry_price_usd": 2.401e-05,
-    "last_check": 1797585569.1722114,
-    "last_pct": 592.63,
-    "last_price": 0.0001663,
-    "max_pct": 730.9,
-    "max_pct_at": 1797544100.6831386,
-    "notified": [
-      30.0,
-      50.0,
-      100.0
-    ],
-    "samples": 67,
-    "symbol": "SABRINA"
-  },
-  "6yQ8NDLdX7rgeVWakBngvwnmSNM7oFqkebSUfqsaBp3": {
-    "alert_ts": 1797542389.3727293,
-    "entry_price_usd": 2.25e-05,
-    "last_check": 1797585569.1722114,
-    "last_pct": 650.22,
-    "last_price": 0.0001688,
-    "max_pct": 672.89,
-    "max_pct_at": 1797544704.0034242,
-    "notified": [
-      30.0,
-      50.0,
-      100.0
-    ],
-    "samples": 67,
-    "symbol": "FAKE"
-  },
   "EYEtN5XiTr65cEevKDCDciJY3Fi6PikeoKgrkTfLeBhg": {
     "alert_ts": 1797583505.925946,
     "entry_price_usd": 0.0001589,
-    "last_check": 1797585569.1722114,
+    "last_check": 1797586171.3877113,
     "last_pct": -0.76,
     "last_price": 0.0001577,
     "max_pct": 0.57,
     "max_pct_at": 1797583958.6858084,
     "notified": [],
-    "samples": 3,
+    "samples": 4,
     "symbol": "SI"
   }
 }
