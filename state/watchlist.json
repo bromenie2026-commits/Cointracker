@@ -2,9 +2,9 @@
   "BxrVt9JfhWyL1uncmh9VWEp557reJ7pktAR38sDNpump": {
     "alert_ts": 1797666351.9898298,
     "entry_price_usd": 2.424e-05,
-    "last_check": 1797700785.7725663,
-    "last_pct": 79.58,
-    "last_price": 4.353e-05,
+    "last_check": 1797701386.8931115,
+    "last_pct": 68.73,
+    "last_price": 4.09e-05,
     "max_pct": 214.73,
     "max_pct_at": 1797684777.3724515,
     "notified": [
@@ -12,19 +12,19 @@
       50.0,
       100.0
     ],
-    "samples": 53,
+    "samples": 54,
     "symbol": "RATTLESNAKE"
   },
   "H6DhsqVVrLdN6bGn6JjaanMVkuQ4A4U8UQ9kqx8Ypump": {
     "alert_ts": 1797697134.3662584,
     "entry_price_usd": 0.0001152,
-    "last_check": 1797700785.7725663,
-    "last_pct": -10.59,
-    "last_price": 0.000103,
+    "last_check": 1797701386.8931115,
+    "last_pct": -19.85,
+    "last_price": 9.233e-05,
     "max_pct": 14.76,
     "max_pct_at": 1797697370.6897206,
     "notified": [],
-    "samples": 6,
+    "samples": 7,
     "symbol": "Oatmeow"
   }
 }
