@@ -2,21 +2,21 @@
   "8ATYw5PXLsfJE3KmXzn7P7n3tdkxte7L1QNa8LfZzeNz": {
     "alert_ts": 1797641051.5313184,
     "entry_price_usd": 8.54e-05,
-    "last_check": 1797673295.1712227,
-    "last_pct": -24.05,
-    "last_price": 6.486e-05,
+    "last_check": 1797673896.3069327,
+    "last_pct": -23.98,
+    "last_price": 6.492e-05,
     "max_pct": 22.37,
     "max_pct_at": 1797654154.0389214,
     "notified": [],
-    "samples": 52,
+    "samples": 53,
     "symbol": "Memestonk"
   },
   "BxrVt9JfhWyL1uncmh9VWEp557reJ7pktAR38sDNpump": {
     "alert_ts": 1797666351.9898298,
     "entry_price_usd": 2.424e-05,
-    "last_check": 1797673295.1712227,
-    "last_pct": 86.01,
-    "last_price": 4.509e-05,
+    "last_check": 1797673896.3069327,
+    "last_pct": 137.21,
+    "last_price": 5.75e-05,
     "max_pct": 151.86,
     "max_pct_at": 1797669327.166014,
     "notified": [
@@ -24,7 +24,7 @@
       50.0,
       100.0
     ],
-    "samples": 11,
+    "samples": 12,
     "symbol": "RATTLESNAKE"
   }
 }
