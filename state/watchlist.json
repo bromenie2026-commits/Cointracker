@@ -2,27 +2,27 @@
   "3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump": {
     "alert_ts": 1797739296.031732,
     "entry_price_usd": 4.324e-05,
-    "last_check": 1797774399.0800142,
-    "last_pct": 1.13,
-    "last_price": 4.373e-05,
+    "last_check": 1797775000.196858,
+    "last_pct": 5.02,
+    "last_price": 4.541e-05,
     "max_pct": 35.36,
     "max_pct_at": 1797757008.0006156,
     "notified": [
       30.0
     ],
-    "samples": 55,
+    "samples": 56,
     "symbol": "NIKUMARU"
   },
   "HBo4vhBfm1xhp8XVyeaDhQ2vKq79nA3TL4Tu6Uu6pump": {
     "alert_ts": 1797773681.6504662,
     "entry_price_usd": 5.169e-05,
-    "last_check": 1797774399.0800142,
-    "last_pct": 9.98,
-    "last_price": 5.685e-05,
+    "last_check": 1797775000.196858,
+    "last_pct": 2.36,
+    "last_price": 5.291e-05,
     "max_pct": 9.98,
     "max_pct_at": 1797774399.0800142,
     "notified": [],
-    "samples": 2,
+    "samples": 3,
     "symbol": "\u7dcf"
   }
 }
