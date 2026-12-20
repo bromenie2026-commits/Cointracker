@@ -2,29 +2,29 @@
   "4a1Wde8CQr1L6kV1RJSfH2WaFMiHGzr9ttHBMz65pump": {
     "alert_ts": 1797787926.0127847,
     "entry_price_usd": 2.497e-05,
-    "last_check": 1797789344.7348115,
-    "last_pct": 34.12,
-    "last_price": 3.349e-05,
+    "last_check": 1797790350.862367,
+    "last_pct": 33.16,
+    "last_price": 3.325e-05,
     "max_pct": 34.12,
     "max_pct_at": 1797789344.7348115,
     "notified": [
       30.0
     ],
-    "samples": 3,
+    "samples": 4,
     "symbol": "404"
   },
   "HBo4vhBfm1xhp8XVyeaDhQ2vKq79nA3TL4Tu6Uu6pump": {
     "alert_ts": 1797773681.6504662,
     "entry_price_usd": 5.169e-05,
-    "last_check": 1797789344.7348115,
-    "last_pct": 11.65,
-    "last_price": 5.771e-05,
+    "last_check": 1797790350.862367,
+    "last_pct": 5.96,
+    "last_price": 5.477e-05,
     "max_pct": 46.04,
     "max_pct_at": 1797784164.9544637,
     "notified": [
       30.0
     ],
-    "samples": 25,
+    "samples": 26,
     "symbol": "\u7dcf"
   }
 }
