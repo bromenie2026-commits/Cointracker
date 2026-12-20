@@ -2,54 +2,54 @@
   "4a1Wde8CQr1L6kV1RJSfH2WaFMiHGzr9ttHBMz65pump": {
     "alert_ts": 1797787926.0127847,
     "entry_price_usd": 2.497e-05,
-    "last_check": 1797802388.3492913,
-    "last_pct": 49.82,
-    "last_price": 3.741e-05,
+    "last_check": 1797802991.7371616,
+    "last_pct": 48.78,
+    "last_price": 3.715e-05,
     "max_pct": 82.9,
     "max_pct_at": 1797794984.983998,
     "notified": [
       30.0,
       50.0
     ],
-    "samples": 23,
+    "samples": 24,
     "symbol": "404"
   },
   "AJjZtSLsqVTPdVVBWnjLvEjiPxSYgNEUf3bxisWKtT5U": {
     "alert_ts": 1797794556.79904,
     "entry_price_usd": 4.753e-05,
-    "last_check": 1797802388.3492913,
-    "last_pct": -26.8,
-    "last_price": 3.479e-05,
+    "last_check": 1797802991.7371616,
+    "last_pct": -21.57,
+    "last_price": 3.728e-05,
     "max_pct": 26.11,
     "max_pct_at": 1797798902.1606078,
     "notified": [],
-    "samples": 12,
+    "samples": 13,
     "symbol": "CLARUS"
   },
   "F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr": {
     "alert_ts": 1797801006.858521,
     "entry_price_usd": 0.000157,
-    "last_check": 1797802388.3492913,
-    "last_pct": -13.31,
-    "last_price": 0.0001361,
+    "last_check": 1797802991.7371616,
+    "last_pct": -32.36,
+    "last_price": 0.0001062,
     "max_pct": 0.19,
     "max_pct_at": 1797801054.005989,
     "notified": [],
-    "samples": 3,
+    "samples": 4,
     "symbol": "SANTAMOUSE"
   },
   "HBo4vhBfm1xhp8XVyeaDhQ2vKq79nA3TL4Tu6Uu6pump": {
     "alert_ts": 1797773681.6504662,
     "entry_price_usd": 5.169e-05,
-    "last_check": 1797802388.3492913,
-    "last_pct": 0.31,
-    "last_price": 5.185e-05,
+    "last_check": 1797802991.7371616,
+    "last_pct": -3.31,
+    "last_price": 4.998e-05,
     "max_pct": 46.04,
     "max_pct_at": 1797784164.9544637,
     "notified": [
       30.0
     ],
-    "samples": 45,
+    "samples": 46,
     "symbol": "\u7dcf"
   }
 }
