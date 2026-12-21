@@ -2,57 +2,45 @@
   "9aSX8tBNHQguGzKkDCdhKrG87bdZuUTqARELFFRkpump": {
     "alert_ts": 1797817597.6686394,
     "entry_price_usd": 6.902e-05,
-    "last_check": 1797837498.4414754,
+    "last_check": 1797838175.2394068,
     "last_pct": 9.91,
     "last_price": 7.586e-05,
     "max_pct": 13.03,
     "max_pct_at": 1797829503.115864,
     "notified": [],
-    "samples": 31,
+    "samples": 32,
     "symbol": "ROBO"
-  },
-  "AJjZtSLsqVTPdVVBWnjLvEjiPxSYgNEUf3bxisWKtT5U": {
-    "alert_ts": 1797794556.79904,
-    "entry_price_usd": 4.753e-05,
-    "last_check": 1797837498.4414754,
-    "last_pct": -43.05,
-    "last_price": 2.707e-05,
-    "max_pct": 26.11,
-    "max_pct_at": 1797798902.1606078,
-    "notified": [],
-    "samples": 67,
-    "symbol": "CLARUS"
   },
   "DcobMYV2Ey7DF9HsgYSK2FzzxWACjy8BQ7P3wSgU5ZYu": {
     "alert_ts": 1797818936.0118167,
     "entry_price_usd": 6.317e-05,
-    "last_check": 1797837498.4414754,
-    "last_pct": -17.92,
-    "last_price": 5.185e-05,
+    "last_check": 1797838175.2394068,
+    "last_pct": -17.56,
+    "last_price": 5.208e-05,
     "max_pct": 0.0,
     "max_pct_at": 1797818936.0118167,
     "notified": [],
-    "samples": 30,
+    "samples": 31,
     "symbol": "SCAT"
   },
   "F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr": {
     "alert_ts": 1797801006.858521,
     "entry_price_usd": 0.000157,
-    "last_check": 1797837498.4414754,
-    "last_pct": -59.99,
-    "last_price": 6.281e-05,
+    "last_check": 1797838175.2394068,
+    "last_pct": -62.18,
+    "last_price": 5.938e-05,
     "max_pct": 18.28,
     "max_pct_at": 1797803700.256039,
     "notified": [],
-    "samples": 58,
+    "samples": 59,
     "symbol": "SANTAMOUSE"
   },
   "GG65sMdRttH3faiTnUFM1FFgkRhZ2jS4zuRrsB8Npump": {
     "alert_ts": 1797818909.9838352,
     "entry_price_usd": 0.0001015,
-    "last_check": 1797837498.4414754,
-    "last_pct": 354.78,
-    "last_price": 0.0004616,
+    "last_check": 1797838175.2394068,
+    "last_pct": 328.57,
+    "last_price": 0.000435,
     "max_pct": 354.78,
     "max_pct_at": 1797837498.4414754,
     "notified": [
@@ -60,7 +48,7 @@
       50.0,
       100.0
     ],
-    "samples": 30,
+    "samples": 31,
     "symbol": "BUTTHOLE"
   }
 }
