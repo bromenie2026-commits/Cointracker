@@ -2,33 +2,33 @@
   "9aSX8tBNHQguGzKkDCdhKrG87bdZuUTqARELFFRkpump": {
     "alert_ts": 1797817597.6686394,
     "entry_price_usd": 6.902e-05,
-    "last_check": 1797849136.6096613,
+    "last_check": 1797850042.9734368,
     "last_pct": 6.51,
     "last_price": 7.351e-05,
     "max_pct": 13.03,
     "max_pct_at": 1797829503.115864,
     "notified": [],
-    "samples": 50,
+    "samples": 51,
     "symbol": "ROBO"
   },
   "DcobMYV2Ey7DF9HsgYSK2FzzxWACjy8BQ7P3wSgU5ZYu": {
     "alert_ts": 1797818936.0118167,
     "entry_price_usd": 6.317e-05,
-    "last_check": 1797849136.6096613,
+    "last_check": 1797850042.9734368,
     "last_pct": -23.59,
     "last_price": 4.827e-05,
     "max_pct": 0.0,
     "max_pct_at": 1797818936.0118167,
     "notified": [],
-    "samples": 49,
+    "samples": 50,
     "symbol": "SCAT"
   },
   "GG65sMdRttH3faiTnUFM1FFgkRhZ2jS4zuRrsB8Npump": {
     "alert_ts": 1797818909.9838352,
     "entry_price_usd": 0.0001015,
-    "last_check": 1797849136.6096613,
-    "last_pct": 222.07,
-    "last_price": 0.0003269,
+    "last_check": 1797850042.9734368,
+    "last_pct": 210.64,
+    "last_price": 0.0003153,
     "max_pct": 522.27,
     "max_pct_at": 1797840255.7070673,
     "notified": [
@@ -36,7 +36,7 @@
       50.0,
       100.0
     ],
-    "samples": 49,
+    "samples": 50,
     "symbol": "BUTTHOLE"
   }
 }
