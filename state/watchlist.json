@@ -38,6 +38,15 @@
     "samples": 37,
     "symbol": "CLARUS"
   },
+  "DcobMYV2Ey7DF9HsgYSK2FzzxWACjy8BQ7P3wSgU5ZYu": {
+    "alert_ts": 1797818936.0118167,
+    "entry_price_usd": 6.317e-05,
+    "max_pct": 0.0,
+    "max_pct_at": 1797818936.0118167,
+    "notified": [],
+    "samples": 0,
+    "symbol": "SCAT"
+  },
   "F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr": {
     "alert_ts": 1797801006.858521,
     "entry_price_usd": 0.000157,
@@ -49,5 +58,14 @@
     "notified": [],
     "samples": 28,
     "symbol": "SANTAMOUSE"
+  },
+  "GG65sMdRttH3faiTnUFM1FFgkRhZ2jS4zuRrsB8Npump": {
+    "alert_ts": 1797818909.9838352,
+    "entry_price_usd": 0.0001015,
+    "max_pct": 0.0,
+    "max_pct_at": 1797818909.9838352,
+    "notified": [],
+    "samples": 0,
+    "symbol": "BUTTHOLE"
   }
 }
