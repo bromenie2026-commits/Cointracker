@@ -2,27 +2,27 @@
   "595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8": {
     "alert_ts": 1797875169.1590962,
     "entry_price_usd": 0.0001567,
-    "last_check": 1797896190.141009,
-    "last_pct": 7.08,
-    "last_price": 0.0001678,
+    "last_check": 1797896791.3166435,
+    "last_pct": 0.38,
+    "last_price": 0.0001573,
     "max_pct": 40.71,
     "max_pct_at": 1797882473.0042677,
     "notified": [
       30.0
     ],
-    "samples": 23,
+    "samples": 24,
     "symbol": "INUTILITY"
   },
   "s24NkrzaWRSLv1QS3er7PSvK6VpshgTpmUbTbAUpump": {
     "alert_ts": 1797885516.3618424,
     "entry_price_usd": 8.039e-05,
-    "last_check": 1797896190.141009,
-    "last_pct": -12.6,
-    "last_price": 7.026e-05,
+    "last_check": 1797896791.3166435,
+    "last_pct": -14.03,
+    "last_price": 6.911e-05,
     "max_pct": 0.0,
     "max_pct_at": 1797885516.3618424,
     "notified": [],
-    "samples": 7,
+    "samples": 8,
     "symbol": "DEGENSANTA"
   }
 }
