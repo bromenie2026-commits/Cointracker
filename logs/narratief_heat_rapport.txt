@@ -1,28 +1,28 @@
 NARRATIEF-HEAT — lanceerde de munt op een hete, opkomende zoekterm?
 ======================================================================
-Gemaakt   : 16-12-2026 01:46 UTC
-Metingen  : 343 gemailde munten met Trends-data
+Gemaakt   : 22-12-2026 13:11 UTC
+Metingen  : 374 gemailde munten met Trends-data
 Heet      : belangstelling >= 50/100 op de lanceerdag
 Stijgend  : minstens 10 hoger dan de week ervoor
-            273 heet, 68 heet én stijgend
+            300 heet, 94 heet én stijgend
 
 MUNTEN DIE HEET LANCEERDEN
 ----------------------------------------------------------------------
-Alle gemailde  (n=343)
-  ooit 2x :   273 heet:  23.8%  |     70 niet:  28.6%  |  p = 0.439
-  ooit 10x:   273 heet:   7.3%  |     70 niet:   5.7%  |  p = 0.796
-Door de harde filters  (n=287)
-  ooit 2x :   230 heet:  23.0%  |     57 niet:  22.8%  |  p = 1.000
-  ooit 10x:   230 heet:   7.4%  |     57 niet:   3.5%  |  p = 0.384
+Alle gemailde  (n=374)
+  ooit 2x :   300 heet:  24.0%  |     74 niet:  29.7%  |  p = 0.369
+  ooit 10x:   300 heet:   7.3%  |     74 niet:   8.1%  |  p = 0.807
+Door de harde filters  (n=312)
+  ooit 2x :   254 heet:  23.6%  |     58 niet:  22.4%  |  p = 1.000
+  ooit 10x:   254 heet:   7.5%  |     58 niet:   3.4%  |  p = 0.388
 
 MUNTEN DIE HEET ÉN STIJGEND LANCEERDEN
 ----------------------------------------------------------------------
-Alle gemailde  (n=343)
-  ooit 2x :    68 heet:  20.6%  |    275 niet:  25.8%  |  p = 0.434
-  ooit 10x:    68 heet:   5.9%  |    275 niet:   7.3%  |  p = 1.000
-Door de harde filters  (n=287)
-  ooit 2x :    53 heet:  18.9%  |    234 niet:  23.9%  |  p = 0.475
-  ooit 10x:    53 heet:   5.7%  |    234 niet:   6.8%  |  p = 1.000
+Alle gemailde  (n=374)
+  ooit 2x :    94 heet:  21.3%  |    280 niet:  26.4%  |  p = 0.340
+  ooit 10x:    94 heet:   6.4%  |    280 niet:   7.9%  |  p = 0.821
+Door de harde filters  (n=312)
+  ooit 2x :    76 heet:  21.1%  |    236 niet:  24.2%  |  p = 0.642
+  ooit 10x:    76 heet:   6.6%  |    236 niet:   6.8%  |  p = 1.000
 
 VOORBEELDEN — hoogste stijgers, met hun heat op de lanceerdag
 ----------------------------------------------------------------------
@@ -44,13 +44,13 @@ VOORBEELDEN — hoogste stijgers, met hun heat op de lanceerdag
   JUPCAT           18.9x  heat  89  stijging   +6.4  ('jupiter')
   WYNX             18.8x  heat   0  stijging  -12.4  ('wynx')
   LYNKS            15.9x  heat  75  stijging  +54.9  ('lynks')
+  MCAT             15.0x  heat 100  stijging  +34.1  ('addicted')
   CHOP             14.4x  heat  83  stijging   -3.0  ('chop')
+  SALVOR           14.1x  heat   0  stijging  -47.4  ('salvor')
   HAPPY            13.7x  heat  70  stijging   +9.1  ('merchant')
+  GAMAL            12.2x  heat  43  stijging  +22.1  ('elgamal')
   FLOPPY           12.0x  heat  92  stijging   +1.0  ('floppy')
-  KILLER           10.7x  heat  73  stijging   -5.1  ('robinhood')
-  CALI             10.6x  heat  42  stijging  -10.0  ('cali')
-  OPTIMUS          10.1x  heat  96  stijging   +9.7  ('optimus')
-  Anonymouse        9.9x  heat   0  stijging  -14.3  ('anonymouse')
+  BASKET           11.8x  heat  94  stijging  +28.9  ('basket')
 
 Lezen: telt vooral 'Door de harde filters'. Scoren hete/stijgende
 munten daar duidelijk hoger, met p onder 0,05, dan zit er een signaal
