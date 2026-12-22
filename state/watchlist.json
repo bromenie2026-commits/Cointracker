@@ -2,59 +2,59 @@
   "2cJKCVC2jWjayLuE2LU9WLvKcrC8qUkMiNwVjMj5pump": {
     "alert_ts": 1797910543.8694305,
     "entry_price_usd": 7.581e-05,
-    "last_check": 1797944240.5554996,
+    "last_check": 1797944861.9488533,
     "last_pct": 3.42,
     "last_price": 7.84e-05,
     "max_pct": 3.42,
     "max_pct_at": 1797942395.3595,
     "notified": [],
-    "samples": 41,
+    "samples": 42,
     "symbol": "ADA"
   },
   "595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8": {
     "alert_ts": 1797922140.8256557,
     "entry_price_usd": 0.0001419,
-    "last_check": 1797944240.5554996,
-    "last_pct": -2.11,
-    "last_price": 0.0001389,
+    "last_check": 1797944861.9488533,
+    "last_pct": -1.69,
+    "last_price": 0.0001395,
     "max_pct": 23.26,
     "max_pct_at": 1797927413.2541015,
     "notified": [],
-    "samples": 23,
+    "samples": 24,
     "symbol": "INUTILITY"
   },
   "7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump": {
     "alert_ts": 1797905398.7244928,
     "entry_price_usd": 3.573e-05,
-    "last_check": 1797944240.5554996,
-    "last_pct": 905.32,
-    "last_price": 0.0003592,
-    "max_pct": 1009.43,
-    "max_pct_at": 1797942998.6960633,
+    "last_check": 1797944861.9488533,
+    "last_pct": 1011.67,
+    "last_price": 0.0003972,
+    "max_pct": 1011.67,
+    "max_pct_at": 1797944861.9488533,
     "notified": [
       30.0,
       50.0,
       100.0
     ],
-    "samples": 49,
+    "samples": 50,
     "symbol": "fomo"
   },
   "EFdLfMdPF5kLhzTtn8kdcK5CHpwQidk6NXcK3fnWETCH": {
     "alert_ts": 1797943111.3275719,
     "entry_price_usd": 4.43e-05,
-    "last_check": 1797944240.5554996,
-    "last_pct": -50.7,
-    "last_price": 2.184e-05,
+    "last_check": 1797944861.9488533,
+    "last_pct": -42.82,
+    "last_price": 2.533e-05,
     "max_pct": 0.0,
     "max_pct_at": 1797943111.3275719,
     "notified": [],
-    "samples": 2,
+    "samples": 3,
     "symbol": "BTCC"
   },
   "GUtW8xWkcDwh4bS8GM6chs6UsPhhFMWDtPkGfmdUpump": {
     "alert_ts": 1797906687.838986,
     "entry_price_usd": 6.683e-05,
-    "last_check": 1797944240.5554996,
+    "last_check": 1797944861.9488533,
     "last_pct": -98.35,
     "last_price": 1.1e-06,
     "max_pct": 167.54,
@@ -64,7 +64,7 @@
       50.0,
       100.0
     ],
-    "samples": 47,
+    "samples": 48,
     "symbol": "SANTAPILL"
   }
 }
