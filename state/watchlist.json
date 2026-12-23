@@ -2,16 +2,19 @@
   "2KMKKTqXuaM2tQktwvBDiR2CFkAp8PatNVP6qhiBknot": {
     "alert_ts": 1797988451.9794052,
     "entry_price_usd": 2.693e-05,
-    "max_pct": 0.0,
-    "max_pct_at": 1797988451.9794052,
+    "last_check": 1797988524.6701822,
+    "last_pct": 3.01,
+    "last_price": 2.774e-05,
+    "max_pct": 3.01,
+    "max_pct_at": 1797988524.6701822,
     "notified": [],
-    "samples": 0,
+    "samples": 1,
     "symbol": "KNOTPAD"
   },
   "6GJHh8qf89SYK6iJDDCR3yRLD4LgbcSesZq3Rk7uPNuE": {
     "alert_ts": 1797972922.3063781,
     "entry_price_usd": 7.214e-05,
-    "last_check": 1797987854.7059357,
+    "last_check": 1797988524.6701822,
     "last_pct": 46.8,
     "last_price": 0.0001059,
     "max_pct": 53.04,
@@ -20,43 +23,43 @@
       30.0,
       50.0
     ],
-    "samples": 24,
+    "samples": 25,
     "symbol": "CONNOR"
   },
   "G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump": {
     "alert_ts": 1797951009.276525,
     "entry_price_usd": 0.0001547,
-    "last_check": 1797987854.7059357,
+    "last_check": 1797988524.6701822,
     "last_pct": -98.07,
     "last_price": 2.98e-06,
     "max_pct": 17.0,
     "max_pct_at": 1797951697.5876455,
     "notified": [],
-    "samples": 49,
+    "samples": 50,
     "symbol": "KESTREL"
   },
   "HzQuef6ZCbZbyTCUk184LUi7ZeqhwYnws5UAnJnvpump": {
     "alert_ts": 1797979425.9307249,
     "entry_price_usd": 0.0001483,
-    "last_check": 1797987854.7059357,
+    "last_check": 1797988524.6701822,
     "last_pct": -1.48,
     "last_price": 0.0001461,
     "max_pct": 1.28,
     "max_pct_at": 1797981392.080903,
     "notified": [],
-    "samples": 15,
+    "samples": 16,
     "symbol": "CAT"
   },
   "rushTurRLznnhH2JrdopmDJUgB9i9QabE5sPRu4d8Tr": {
     "alert_ts": 1797965010.8621027,
     "entry_price_usd": 5.115e-05,
-    "last_check": 1797987854.7059357,
-    "last_pct": -38.92,
-    "last_price": 3.124e-05,
+    "last_check": 1797988524.6701822,
+    "last_pct": -38.77,
+    "last_price": 3.132e-05,
     "max_pct": 0.0,
     "max_pct_at": 1797965010.8621027,
     "notified": [],
-    "samples": 36,
+    "samples": 37,
     "symbol": "RUSH"
   }
 }
