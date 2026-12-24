@@ -11,6 +11,15 @@
     "samples": 10,
     "symbol": "NETCHY"
   },
+  "2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc": {
+    "alert_ts": 1798138699.9556396,
+    "entry_price_usd": 3.253e-05,
+    "max_pct": 0.0,
+    "max_pct_at": 1798138699.9556396,
+    "notified": [],
+    "samples": 0,
+    "symbol": "RESIST"
+  },
   "2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv": {
     "alert_ts": 1798133494.2182,
     "entry_price_usd": 0.0001256,
@@ -64,5 +73,14 @@
     "notified": [],
     "samples": 47,
     "symbol": "PLEDGY"
+  },
+  "FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo": {
+    "alert_ts": 1798138716.1513062,
+    "entry_price_usd": 0.0001584,
+    "max_pct": 0.0,
+    "max_pct_at": 1798138716.1513062,
+    "notified": [],
+    "samples": 0,
+    "symbol": "KEKIUS"
   }
 }
