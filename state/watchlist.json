@@ -2,66 +2,66 @@
   "2dSSA3yXmQ2s6nWCMGVa9X2PPrbsWonLkB7MiqxFrLBv": {
     "alert_ts": 1798132197.4428554,
     "entry_price_usd": 0.000161,
-    "last_check": 1798136577.8450744,
-    "last_pct": -14.91,
-    "last_price": 0.000137,
+    "last_check": 1798137182.2562828,
+    "last_pct": -25.59,
+    "last_price": 0.0001198,
     "max_pct": 0.0,
     "max_pct_at": 1798132197.4428554,
     "notified": [],
-    "samples": 7,
+    "samples": 8,
     "symbol": "NETCHY"
   },
   "2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv": {
     "alert_ts": 1798133494.2182,
     "entry_price_usd": 0.0001256,
-    "last_check": 1798136577.8450744,
-    "last_pct": 38.22,
-    "last_price": 0.0001736,
+    "last_check": 1798137182.2562828,
+    "last_pct": 36.7,
+    "last_price": 0.0001717,
     "max_pct": 38.22,
     "max_pct_at": 1798136577.8450744,
     "notified": [
       30.0
     ],
-    "samples": 5,
+    "samples": 6,
     "symbol": "ZSHIB"
   },
   "6mfUBPukxABGkmxDazXKKpZR9226fw4etVLvyd91ETCH": {
     "alert_ts": 1798105818.8445952,
     "entry_price_usd": 0.0001541,
-    "last_check": 1798136577.8450744,
-    "last_pct": -61.02,
-    "last_price": 6.007e-05,
+    "last_check": 1798137182.2562828,
+    "last_pct": -62.09,
+    "last_price": 5.842e-05,
     "max_pct": 0.0,
     "max_pct_at": 1798105818.8445952,
     "notified": [],
-    "samples": 35,
+    "samples": 36,
     "symbol": "SPC"
   },
   "BHpznM3keSTmC7KvQCRxYGhVMqV7NXcBfriMWouuARNx": {
     "alert_ts": 1798130814.57048,
     "entry_price_usd": 2.72e-05,
-    "last_check": 1798136577.8450744,
-    "last_pct": 56.8,
-    "last_price": 4.265e-05,
-    "max_pct": 56.8,
-    "max_pct_at": 1798136577.8450744,
+    "last_check": 1798137182.2562828,
+    "last_pct": 79.23,
+    "last_price": 4.875e-05,
+    "max_pct": 79.23,
+    "max_pct_at": 1798137182.2562828,
     "notified": [
       30.0,
       50.0
     ],
-    "samples": 9,
+    "samples": 10,
     "symbol": "RAIL"
   },
   "E4wBTD7sWMYS1NihTuFkpJsEb9rKW5BswfhvystVhjKQ": {
     "alert_ts": 1798097222.0169978,
     "entry_price_usd": 0.0001562,
-    "last_check": 1798136577.8450744,
-    "last_pct": -34.89,
-    "last_price": 0.0001017,
+    "last_check": 1798137182.2562828,
+    "last_pct": -32.71,
+    "last_price": 0.0001051,
     "max_pct": 0.0,
     "max_pct_at": 1798097222.0169978,
     "notified": [],
-    "samples": 44,
+    "samples": 45,
     "symbol": "PLEDGY"
   }
 }
