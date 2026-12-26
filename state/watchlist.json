@@ -11,6 +11,15 @@
     "samples": 19,
     "symbol": "NETCHY"
   },
+  "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": {
+    "alert_ts": 1798304949.9178813,
+    "entry_price_usd": 8.461e-05,
+    "max_pct": 0.0,
+    "max_pct_at": 1798304949.9178813,
+    "notified": [],
+    "samples": 0,
+    "symbol": "ZECT"
+  },
   "DmXCkZ8RfDb9vDoxgzkkrP113Vb8hRAR1KnNtSbMpump": {
     "alert_ts": 1798285018.782946,
     "entry_price_usd": 7.856e-05,
@@ -66,5 +75,14 @@
     "notified": [],
     "samples": 10,
     "symbol": "WLCCC"
+  },
+  "rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13": {
+    "alert_ts": 1798304939.0709414,
+    "entry_price_usd": 8.59e-05,
+    "max_pct": 0.0,
+    "max_pct_at": 1798304939.0709414,
+    "notified": [],
+    "samples": 0,
+    "symbol": "Ultron"
   }
 }
