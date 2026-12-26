@@ -2,31 +2,31 @@
   "2dSSA3yXmQ2s6nWCMGVa9X2PPrbsWonLkB7MiqxFrLBv": {
     "alert_ts": 1798240817.9689484,
     "entry_price_usd": 0.0001119,
-    "last_check": 1798253288.6630273,
+    "last_check": 1798253354.2405648,
     "last_pct": 0.09,
     "last_price": 0.000112,
     "max_pct": 13.94,
     "max_pct_at": 1798243093.4789882,
     "notified": [],
-    "samples": 19,
+    "samples": 20,
     "symbol": "NETCHY"
   },
   "2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc": {
     "alert_ts": 1798235635.13704,
     "entry_price_usd": 9.022e-05,
-    "last_check": 1798253288.6630273,
+    "last_check": 1798253354.2405648,
     "last_pct": -18.82,
     "last_price": 7.324e-05,
     "max_pct": 0.0,
     "max_pct_at": 1798235635.13704,
     "notified": [],
-    "samples": 27,
+    "samples": 28,
     "symbol": "RESIST"
   },
   "3gSHjSYxeWdEJmyFqwkab24jLKAFUimkK5QLbHW7W5WD": {
     "alert_ts": 1798221166.8604832,
     "entry_price_usd": 5.64e-05,
-    "last_check": 1798253288.6630273,
+    "last_check": 1798253354.2405648,
     "last_pct": 30.09,
     "last_price": 7.337e-05,
     "max_pct": 230.14,
@@ -36,46 +36,46 @@
       50.0,
       100.0
     ],
-    "samples": 49,
+    "samples": 50,
     "symbol": "BAT"
   },
   "FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump": {
     "alert_ts": 1798219935.3938637,
     "entry_price_usd": 3.636e-05,
-    "last_check": 1798253288.6630273,
-    "last_pct": 10.64,
-    "last_price": 4.023e-05,
+    "last_check": 1798253354.2405648,
+    "last_pct": 14.52,
+    "last_price": 4.164e-05,
     "max_pct": 51.29,
     "max_pct_at": 1798243093.4789882,
     "notified": [
       30.0,
       50.0
     ],
-    "samples": 51,
+    "samples": 52,
     "symbol": "BBLX"
   },
   "FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo": {
     "alert_ts": 1798227787.6816714,
     "entry_price_usd": 0.0001084,
-    "last_check": 1798253288.6630273,
+    "last_check": 1798253354.2405648,
     "last_pct": -16.6,
     "last_price": 9.041e-05,
     "max_pct": 0.0,
     "max_pct_at": 1798227787.6816714,
     "notified": [],
-    "samples": 39,
+    "samples": 40,
     "symbol": "KEKIUS"
   },
   "rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13": {
     "alert_ts": 1798246079.1053843,
     "entry_price_usd": 8.06e-05,
-    "last_check": 1798253288.6630273,
-    "last_pct": -43.21,
-    "last_price": 4.577e-05,
+    "last_check": 1798253354.2405648,
+    "last_pct": -43.82,
+    "last_price": 4.528e-05,
     "max_pct": 0.05,
     "max_pct_at": 1798246097.6402326,
     "notified": [],
-    "samples": 12,
+    "samples": 13,
     "symbol": "Ultron"
   }
 }
