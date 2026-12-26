@@ -2,33 +2,33 @@
   "2dSSA3yXmQ2s6nWCMGVa9X2PPrbsWonLkB7MiqxFrLBv": {
     "alert_ts": 1798287637.4845564,
     "entry_price_usd": 0.0001459,
-    "last_check": 1798303507.3989592,
-    "last_pct": -17.61,
-    "last_price": 0.0001202,
+    "last_check": 1798304111.8179598,
+    "last_pct": -21.52,
+    "last_price": 0.0001145,
     "max_pct": 10.9,
     "max_pct_at": 1798298369.874941,
     "notified": [],
-    "samples": 17,
+    "samples": 18,
     "symbol": "NETCHY"
   },
   "DmXCkZ8RfDb9vDoxgzkkrP113Vb8hRAR1KnNtSbMpump": {
     "alert_ts": 1798285018.782946,
     "entry_price_usd": 7.856e-05,
-    "last_check": 1798303507.3989592,
+    "last_check": 1798304111.8179598,
     "last_pct": -98.59,
     "last_price": 1.106e-06,
     "max_pct": 0.0,
     "max_pct_at": 1798285018.782946,
     "notified": [],
-    "samples": 21,
+    "samples": 22,
     "symbol": "ZEAL"
   },
   "Dmbdo5JHdF3i1KRK9M5RiEZ4NtxaCPKHfqBHYmHppump": {
     "alert_ts": 1798281096.722552,
     "entry_price_usd": 7.9e-05,
-    "last_check": 1798303507.3989592,
+    "last_check": 1798304111.8179598,
     "last_pct": -98.21,
-    "last_price": 1.417e-06,
+    "last_price": 1.413e-06,
     "max_pct": 109.49,
     "max_pct_at": 1798288926.5162425,
     "notified": [
@@ -36,34 +36,34 @@
       50.0,
       100.0
     ],
-    "samples": 26,
+    "samples": 27,
     "symbol": "zMeme"
   },
   "FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump": {
     "alert_ts": 1798283788.5231714,
     "entry_price_usd": 3.959e-05,
-    "last_check": 1798303507.3989592,
-    "last_pct": 54.28,
-    "last_price": 6.108e-05,
-    "max_pct": 87.35,
-    "max_pct_at": 1798301997.4893656,
+    "last_check": 1798304111.8179598,
+    "last_pct": 90.88,
+    "last_price": 7.557e-05,
+    "max_pct": 90.88,
+    "max_pct_at": 1798304111.8179598,
     "notified": [
       30.0,
       50.0
     ],
-    "samples": 23,
+    "samples": 24,
     "symbol": "BBLX"
   },
   "hnnqquBhsDMByZ8mX2WUoxBTPGH8oL9Z7EbpsiCpump": {
     "alert_ts": 1798298420.6056259,
     "entry_price_usd": 8.941e-05,
-    "last_check": 1798303507.3989592,
-    "last_pct": -16.59,
-    "last_price": 7.458e-05,
+    "last_check": 1798304111.8179598,
+    "last_pct": -15.52,
+    "last_price": 7.553e-05,
     "max_pct": 0.0,
     "max_pct_at": 1798298420.6056259,
     "notified": [],
-    "samples": 8,
+    "samples": 9,
     "symbol": "WLCCC"
   }
 }
