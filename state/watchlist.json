@@ -2,56 +2,59 @@
   "2tCcEZEBqnfmYZELvBY92iuXHaUKQjNg3EbMnc585G5R": {
     "alert_ts": 1798329860.4685857,
     "entry_price_usd": 9.158e-05,
-    "last_check": 1798354553.9438107,
-    "last_pct": -7.65,
-    "last_price": 8.457e-05,
+    "last_check": 1798355161.7246366,
+    "last_pct": -7.11,
+    "last_price": 8.507e-05,
     "max_pct": 43.59,
     "max_pct_at": 1798333346.5332463,
     "notified": [
       30.0
     ],
-    "samples": 40,
+    "samples": 41,
     "symbol": "DINO"
   },
   "2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc": {
     "alert_ts": 1798354914.6322331,
     "entry_price_usd": 8.561e-05,
+    "last_check": 1798355161.7246366,
+    "last_pct": -0.43,
+    "last_price": 8.524e-05,
     "max_pct": 0.0,
     "max_pct_at": 1798354914.6322331,
     "notified": [],
-    "samples": 0,
+    "samples": 1,
     "symbol": "RESIST"
   },
   "6tQQDDusqCNcivQnPKHKifG9wVi2hXb4T1c4LMB2ogg4": {
     "alert_ts": 1798327140.496997,
     "entry_price_usd": 5.863e-05,
-    "last_check": 1798354553.9438107,
-    "last_pct": -36.72,
-    "last_price": 3.71e-05,
+    "last_check": 1798355161.7246366,
+    "last_pct": -38.31,
+    "last_price": 3.617e-05,
     "max_pct": 0.0,
     "max_pct_at": 1798327140.496997,
     "notified": [],
-    "samples": 44,
+    "samples": 45,
     "symbol": "GOLD"
   },
   "7GwzRcHTVr7EciqNscynNWxxqcdzKEyD87shNpDrpump": {
     "alert_ts": 1798323057.2550359,
     "entry_price_usd": 4.913e-05,
-    "last_check": 1798354553.9438107,
-    "last_pct": -74.21,
-    "last_price": 1.267e-05,
+    "last_check": 1798355161.7246366,
+    "last_pct": -74.96,
+    "last_price": 1.23e-05,
     "max_pct": 24.61,
     "max_pct_at": 1798326168.4941492,
     "notified": [],
-    "samples": 50,
+    "samples": 51,
     "symbol": "IDYL"
   },
   "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump": {
     "alert_ts": 1798325809.9246292,
     "entry_price_usd": 2.504e-05,
-    "last_check": 1798354553.9438107,
-    "last_pct": 222.56,
-    "last_price": 8.077e-05,
+    "last_check": 1798355161.7246366,
+    "last_pct": 223.04,
+    "last_price": 8.089e-05,
     "max_pct": 4712.3,
     "max_pct_at": 1798332736.6161275,
     "notified": [
@@ -59,15 +62,15 @@
       50.0,
       100.0
     ],
-    "samples": 46,
+    "samples": 47,
     "symbol": "BABYZOGE"
   },
   "E3VtA56AVuYc24SXGbaAMHaGx8WWoScAzf3VWCC8swrm": {
     "alert_ts": 1798341178.4871519,
     "entry_price_usd": 4.684e-05,
-    "last_check": 1798354553.9438107,
-    "last_pct": 132.92,
-    "last_price": 0.0001091,
+    "last_check": 1798355161.7246366,
+    "last_pct": 123.31,
+    "last_price": 0.0001046,
     "max_pct": 231.98,
     "max_pct_at": 1798349358.737481,
     "notified": [
@@ -75,45 +78,45 @@
       50.0,
       100.0
     ],
-    "samples": 22,
+    "samples": 23,
     "symbol": "OPENNEON"
   },
   "EazPeRMzT4fTu5nN6doXHqY8G26ayeQmfGd8GrC7pump": {
     "alert_ts": 1798350569.882825,
     "entry_price_usd": 7.581e-05,
-    "last_check": 1798354553.9438107,
+    "last_check": 1798355161.7246366,
     "last_pct": -98.37,
     "last_price": 1.239e-06,
     "max_pct": 0.0,
     "max_pct_at": 1798350569.882825,
     "notified": [],
-    "samples": 8,
+    "samples": 9,
     "symbol": "BABYGROK"
   },
   "GNgQJxeVdY65RQAP71j6Jn4CCtG5KEYMNcJxdhUapump": {
     "alert_ts": 1798342409.592284,
     "entry_price_usd": 6.822e-05,
-    "last_check": 1798354553.9438107,
-    "last_pct": 4.21,
-    "last_price": 7.109e-05,
+    "last_check": 1798355161.7246366,
+    "last_pct": 3.97,
+    "last_price": 7.093e-05,
     "max_pct": 4.21,
     "max_pct_at": 1798354553.9438107,
     "notified": [],
-    "samples": 20,
+    "samples": 21,
     "symbol": "$1"
   },
   "mamZzmVrpyXdS9nzpaCUv4F4VDAkmixFW8Fu7z6pump": {
     "alert_ts": 1798317774.6965034,
     "entry_price_usd": 4.216e-05,
-    "last_check": 1798354553.9438107,
-    "last_pct": 26.85,
-    "last_price": 5.348e-05,
+    "last_check": 1798355161.7246366,
+    "last_pct": 24.36,
+    "last_price": 5.243e-05,
     "max_pct": 48.46,
     "max_pct_at": 1798318130.4962873,
     "notified": [
       30.0
     ],
-    "samples": 58,
+    "samples": 59,
     "symbol": "BUNO"
   }
 }
