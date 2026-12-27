@@ -1,46 +1,46 @@
 VROEGE KOPERS — zitten dezelfde wallets steeds in de winnaars?
 ==================================================================
-Gemaakt       : 20-12-2026 09:05 UTC
-Munten        : 1738 bekeken, 1499 met kopers én een uitkomst
+Gemaakt       : 27-12-2026 10:10 UTC
+Munten        : 1800 bekeken, 1528 met kopers én een uitkomst
 Winnaars      : 34 (ooit 10x of meer)
-Dekking       : begin niet bereikt 199, geen kopers gevonden 1, ok 1538
-Wallets       : 10323 verschillende vroege kopers
+Dekking       : begin niet bereikt 217, geen kopers gevonden 1, ok 1582
+Wallets       : 10492 verschillende vroege kopers
 Bots/snipers  : 4 (zitten in meer dan 15% van alle munten; tellen niet mee)
 
-Wallets die in 2 of meer munten vroeg zaten: 1924
+Wallets die in 2 of meer munten vroeg zaten: 1951
 
 Meest opvallend (in de meeste winnaars):
-  4Z71k6f7…  6 winnaars / 150 munten   DONNA, OPTIMUS, SAAR, ZENO, GLITCH, WYNX
-  DFVUq1Ja…  3 winnaars / 35 munten   SAAR, OPTIMUS, WYNX
+  4Z71k6f7…  6 winnaars / 150 munten   DONNA, WYNX, ZENO, GLITCH, SAAR, OPTIMUS
+  DFVUq1Ja…  3 winnaars / 35 munten   WYNX, SAAR, OPTIMUS
   Aa6jyRn6…  2 winnaars / 2 munten   GTA, Doge2
-  DiTnRG79…  2 winnaars / 4 munten   Doge2, GTA
-  G4EJsa6U…  2 winnaars / 6 munten   MCAT, SALVOR
+  DiTnRG79…  2 winnaars / 4 munten   GTA, Doge2
+  G4EJsa6U…  2 winnaars / 6 munten   SALVOR, MCAT
   2yik7ZsL…  2 winnaars / 7 munten   GLITCH, ZENO
   7QXJ3uqF…  2 winnaars / 9 munten   DONNA, GLITCH
-  FVbbUKqs…  2 winnaars / 10 munten   SAAR, WYNX
+  FVbbUKqs…  2 winnaars / 10 munten   WYNX, SAAR
   BnnNJJgy…  2 winnaars / 16 munten   OPTIMUS, WYNX
-  3qYQPDVC…  2 winnaars / 24 munten   DONNA, GLITCH
-  BCBaPn5b…  2 winnaars / 24 munten   SIDOOR, Rings
-  E469kLRE…  2 winnaars / 26 munten   SAAR, WYNX
-  CiUqPLsn…  2 winnaars / 27 munten   ZENO, GLITCH
-  BRFFSQro…  2 winnaars / 31 munten   SAAR, WYNX
-  E39iSEJF…  2 winnaars / 31 munten   MCAT, BURN
+  3qYQPDVC…  2 winnaars / 24 munten   GLITCH, DONNA
+  BCBaPn5b…  2 winnaars / 25 munten   SIDOOR, Rings
+  E469kLRE…  2 winnaars / 26 munten   WYNX, SAAR
+  CiUqPLsn…  2 winnaars / 27 munten   GLITCH, ZENO
+  BRFFSQro…  2 winnaars / 31 munten   WYNX, SAAR
+  E39iSEJF…  2 winnaars / 31 munten   BURN, MCAT
 
 Zonder de munt zelf (optimistisch)
 ------------------------------------------------------------------
-  Munten met minstens één 'winnaarswallet' vroeg erin : 918
+  Munten met minstens één 'winnaarswallet' vroeg erin : 928
     daarvan werd winnaar                         : 16 (2%)
-  Munten zonder zo'n wallet                         : 581
+  Munten zonder zo'n wallet                         : 600
     daarvan werd winnaar                         : 18 (3%)
-  Toevalskans (Fisher)                              : 0.108
+  Toevalskans (Fisher)                              : 0.111
 
 Alleen eerdere winnaars (wat de bot echt had kunnen weten)
 ------------------------------------------------------------------
-  Munten met minstens één 'winnaarswallet' vroeg erin : 735
+  Munten met minstens één 'winnaarswallet' vroeg erin : 745
     daarvan werd winnaar                         : 11 (1%)
-  Munten zonder zo'n wallet                         : 764
+  Munten zonder zo'n wallet                         : 783
     daarvan werd winnaar                         : 23 (3%)
-  Toevalskans (Fisher)                              : 0.056
+  Toevalskans (Fisher)                              : 0.057
 
 Lezen: het tweede blok is het enige dat telt. Scoren munten met een
 'winnaarswallet' daar duidelijk hoger dan zonder, en is de toevalskans
