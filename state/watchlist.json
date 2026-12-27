@@ -41,6 +41,15 @@
     "samples": 47,
     "symbol": "Pyon"
   },
+  "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump": {
+    "alert_ts": 1798413793.61993,
+    "entry_price_usd": 0.0001007,
+    "max_pct": 0.0,
+    "max_pct_at": 1798413793.61993,
+    "notified": [],
+    "samples": 0,
+    "symbol": "BABYZOGE"
+  },
   "9oijxK7S89VrbbqycxxY8ZNHvyJDmJQco32grH8Spump": {
     "alert_ts": 1798379185.0781043,
     "entry_price_usd": 1.679e-05,
@@ -64,5 +73,14 @@
     "notified": [],
     "samples": 24,
     "symbol": "CONK"
+  },
+  "L7HuBvxKax3K4cr3YFdL9AiZj7UiMc9pM97hkiwfobo": {
+    "alert_ts": 1798413714.2858493,
+    "entry_price_usd": 2.447e-05,
+    "max_pct": 0.0,
+    "max_pct_at": 1798413714.2858493,
+    "notified": [],
+    "samples": 0,
+    "symbol": "FOBO"
   }
 }
