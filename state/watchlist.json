@@ -1,59 +1,31 @@
 {
-  "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump": {
-    "alert_ts": 1798413793.61993,
-    "entry_price_usd": 0.0001007,
-    "last_check": 1798456496.088959,
-    "last_pct": -0.6,
-    "last_price": 0.0001001,
-    "max_pct": 14.9,
-    "max_pct_at": 1798426273.2679462,
-    "notified": [],
-    "samples": 63,
-    "symbol": "BABYZOGE"
-  },
   "GuVRiNCjVGodq94dnxREcbgYwYxY4fFgM91Cqz2V11WT": {
     "alert_ts": 1798415030.8220522,
     "entry_price_usd": 2.385e-05,
-    "last_check": 1798456496.088959,
-    "last_pct": 6.92,
-    "last_price": 2.55e-05,
+    "last_check": 1798457099.4278512,
+    "last_pct": 7.46,
+    "last_price": 2.563e-05,
     "max_pct": 31.49,
     "max_pct_at": 1798450074.4745426,
     "notified": [
       30.0
     ],
-    "samples": 61,
+    "samples": 62,
     "symbol": "DEWAR"
-  },
-  "L7HuBvxKax3K4cr3YFdL9AiZj7UiMc9pM97hkiwfobo": {
-    "alert_ts": 1798413714.2858493,
-    "entry_price_usd": 2.447e-05,
-    "last_check": 1798456496.088959,
-    "last_pct": -90.55,
-    "last_price": 2.313e-06,
-    "max_pct": 140.58,
-    "max_pct_at": 1798414770.8910365,
-    "notified": [
-      30.0,
-      50.0,
-      100.0
-    ],
-    "samples": 63,
-    "symbol": "FOBO"
   },
   "SNKYX2Lf3g146FMDXri48Cqi9cWi3SStbno74Ndpump": {
     "alert_ts": 1798436808.565987,
     "entry_price_usd": 3.352e-05,
-    "last_check": 1798456496.088959,
-    "last_pct": 8.62,
-    "last_price": 3.641e-05,
+    "last_check": 1798457099.4278512,
+    "last_pct": 13.25,
+    "last_price": 3.796e-05,
     "max_pct": 94.66,
     "max_pct_at": 1798438250.8264904,
     "notified": [
       30.0,
       50.0
     ],
-    "samples": 28,
+    "samples": 29,
     "symbol": "BLOOD"
   }
 }
