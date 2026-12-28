@@ -1,34 +1,34 @@
 NARRATIEF-TEST — doen munten die op het nieuws inspelen het beter?
 ======================================================================
-Gemaakt   : 21-12-2026 14:42 UTC
-Munten    : 27275 met bekende uitkomst, sinds 21-08
-Wikipedia : 125 dagen opgehaald (17-08 t/m 20-12), Engels + Nederlands
+Gemaakt   : 28-12-2026 15:59 UTC
+Munten    : 28363 met bekende uitkomst, sinds 21-08
+Wikipedia : 132 dagen opgehaald (17-08 t/m 26-12), Engels + Nederlands
 Match     : een woord uit naam/symbool staat in een top-artikel op de lanceerdag of de dag ervoor
-            4109 munten matchen (top 1000), 1785 in de strenge variant (top 200)
+            4326 munten matchen (top 1000), 1888 in de strenge variant (top 200)
 
 MATCH MET WIKIPEDIA (top 1000)
 ----------------------------------------------------------------------
-Alle munten  (n=27275)
-  ooit 2x :   4109 met match:   3.7%  |   23166 zonder:   4.1%  |  p = 0.182
-  ooit 10x:   4109 met match:   0.7%  |   23166 zonder:   0.9%  |  p = 0.230
-Door de harde filters  (n=4457)
-  ooit 2x :    673 met match:   5.9%  |    3784 zonder:   7.5%  |  p = 0.170
-  ooit 10x:    673 met match:   1.2%  |    3784 zonder:   1.6%  |  p = 0.606
-Gemaild  (n=1713)
-  ooit 2x :    230 met match:  13.5%  |    1483 zonder:  18.1%  |  p = 0.093
-  ooit 10x:    230 met match:   3.5%  |    1483 zonder:   4.8%  |  p = 0.498
+Alle munten  (n=28363)
+  ooit 2x :   4326 met match:   3.6%  |   24037 zonder:   4.2%  |  p = 0.088
+  ooit 10x:   4326 met match:   0.7%  |   24037 zonder:   0.9%  |  p = 0.205
+Door de harde filters  (n=4641)
+  ooit 2x :    728 met match:   6.2%  |    3913 zonder:   7.5%  |  p = 0.215
+  ooit 10x:    728 met match:   1.2%  |    3913 zonder:   1.5%  |  p = 0.620
+Gemaild  (n=1765)
+  ooit 2x :    242 met match:  13.6%  |    1523 zonder:  18.5%  |  p = 0.071
+  ooit 10x:    242 met match:   3.3%  |    1523 zonder:   4.7%  |  p = 0.406
 
 MATCH MET WIKIPEDIA (top 200, alleen echte uitschieters)
 ----------------------------------------------------------------------
-Alle munten  (n=27275)
-  ooit 2x :   1785 met match:   3.8%  |   25490 zonder:   4.1%  |  p = 0.576
-  ooit 10x:   1785 met match:   0.8%  |   25490 zonder:   0.9%  |  p = 0.894
-Door de harde filters  (n=4457)
-  ooit 2x :    297 met match:   4.7%  |    4160 zonder:   7.5%  |  p = 0.083
-  ooit 10x:    297 met match:   0.7%  |    4160 zonder:   1.6%  |  p = 0.322
-Gemaild  (n=1713)
-  ooit 2x :    102 met match:  10.8%  |    1611 zonder:  17.9%  |  p = 0.079
-  ooit 10x:    102 met match:   1.0%  |    1611 zonder:   4.8%  |  p = 0.085
+Alle munten  (n=28363)
+  ooit 2x :   1888 met match:   3.8%  |   26475 zonder:   4.1%  |  p = 0.471
+  ooit 10x:   1888 met match:   0.8%  |   26475 zonder:   0.8%  |  p = 1.000
+Door de harde filters  (n=4641)
+  ooit 2x :    324 met match:   4.9%  |    4317 zonder:   7.5%  |  p = 0.097
+  ooit 10x:    324 met match:   0.9%  |    4317 zonder:   1.5%  |  p = 0.630
+Gemaild  (n=1765)
+  ooit 2x :    108 met match:  11.1%  |    1657 zonder:  18.3%  |  p = 0.068
+  ooit 10x:    108 met match:   0.9%  |    1657 zonder:   4.8%  |  p = 0.088
 
 VOORBEELDEN — klopt de match? (hoogste stijgers met een match)
 ----------------------------------------------------------------------
@@ -44,19 +44,19 @@ VOORBEELDEN — klopt de match? (hoogste stijgers met een match)
   women            56.1x  'women' in 2026_Women's_FIH_Hockey_World_Cup (#56, en)
   George           49.5x  'george' in George_Michael (#103, en)
   SI276            42.9x  'intelligence' in Artificial_intelligence (#246, en)
-  DOOMSDAY         35.1x  'doomsday' in Avengers:_Doomsday (#48, en)
+  DOOMSDAY         35.1x  'doomsday' in Avengers:_Doomsday (#158, en)
   JEANCOIN         30.0x  'jean' in Jean-Marie_Pfaff (#177, nl)
   Steve            23.0x  'steve' in Steve_Aoki (#373, en)
-  AGI              21.5x  'intelligence' in Artificial_intelligence (#359, en)
+  AGI              21.5x  'artificial' in Artificial_intelligence (#359, en)
   CLAUDIA          19.7x  'claudia' in Claudia_de_Breij (#26, nl)
   FTR              17.5x  'tesla' in Nikola_Tesla (#608, nl)
+  PLAY             17.5x  'play' in Play_Misty_for_Me (#134, en)
   Doggo            17.4x  'dancing' in Dancing_with_the_Stars_(American_TV_seri (#445, en)
   SWIFT            14.9x  'swift' in Taylor_Swift (#492, en)
   Frank            14.1x  'frank' in Anne_Frank (#207, nl)
   PEAK             12.7x  'peak' in Nub_Peak (#921, en)
   FEPE             11.5x  'quantum' in Post-quantum_cryptography (#48, en)
   Chinese          11.3x  'chinese' in Chinese_Muur (#884, nl)
-  SDR              11.0x  'space' in World_Space_Week (#43, en)
 
 Lezen: kijk eerst naar de voorbeelden. Zijn dat echte nieuwsmunten, of
 toevallige woordovereenkomsten? Pas als de matches kloppen, zeggen de
