@@ -1,17 +1,29 @@
 {
-  "SNKYX2Lf3g146FMDXri48Cqi9cWi3SStbno74Ndpump": {
-    "alert_ts": 1798436808.565987,
-    "entry_price_usd": 3.352e-05,
-    "last_check": 1798463285.3173687,
-    "last_pct": -13.99,
-    "last_price": 2.883e-05,
-    "max_pct": 94.66,
-    "max_pct_at": 1798438250.8264904,
-    "notified": [
-      30.0,
-      50.0
-    ],
-    "samples": 38,
-    "symbol": "BLOOD"
+  "5jn5vDMfbYxzV8T5pw35BMS4ohL4z23UJ9jF1N1Tpump": {
+    "alert_ts": 1798485019.2074547,
+    "entry_price_usd": 8.328e-05,
+    "max_pct": 0.0,
+    "max_pct_at": 1798485019.2074547,
+    "notified": [],
+    "samples": 0,
+    "symbol": "BULLY"
+  },
+  "B8G67Yk8rKsQ7Y7udzhJPibq2DqCY2sczaFakdnFeAxE": {
+    "alert_ts": 1798485037.6810005,
+    "entry_price_usd": 5.531e-05,
+    "max_pct": 0.0,
+    "max_pct_at": 1798485037.6810005,
+    "notified": [],
+    "samples": 0,
+    "symbol": "FOX"
+  },
+  "zukBq8SuLnHiJwqj4151ZMGBUaiAsQgiuWwCYVAo9FP": {
+    "alert_ts": 1798485045.7798061,
+    "entry_price_usd": 4.875e-05,
+    "max_pct": 0.0,
+    "max_pct_at": 1798485045.7798061,
+    "notified": [],
+    "samples": 0,
+    "symbol": "FGOAT"
   }
 }
