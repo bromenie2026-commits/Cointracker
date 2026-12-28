@@ -2,45 +2,45 @@
   "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump": {
     "alert_ts": 1798413793.61993,
     "entry_price_usd": 0.0001007,
-    "last_check": 1798436192.5417314,
-    "last_pct": -10.29,
-    "last_price": 9.034e-05,
+    "last_check": 1798436884.997887,
+    "last_pct": -16.12,
+    "last_price": 8.447e-05,
     "max_pct": 14.9,
     "max_pct_at": 1798426273.2679462,
     "notified": [],
-    "samples": 35,
+    "samples": 36,
     "symbol": "BABYZOGE"
   },
   "FUQZ1EdEe3o651p71hkjK7Vsf9PWMbs6h71ATXH5hCT5": {
     "alert_ts": 1798398636.3099132,
     "entry_price_usd": 8.789e-05,
-    "last_check": 1798436192.5417314,
-    "last_pct": -50.63,
-    "last_price": 4.339e-05,
+    "last_check": 1798436884.997887,
+    "last_pct": -52.14,
+    "last_price": 4.206e-05,
     "max_pct": 14.23,
     "max_pct_at": 1798399056.7183042,
     "notified": [],
-    "samples": 59,
+    "samples": 60,
     "symbol": "CONK"
   },
   "GuVRiNCjVGodq94dnxREcbgYwYxY4fFgM91Cqz2V11WT": {
     "alert_ts": 1798415030.8220522,
     "entry_price_usd": 2.385e-05,
-    "last_check": 1798436192.5417314,
+    "last_check": 1798436884.997887,
     "last_pct": 1.05,
     "last_price": 2.41e-05,
     "max_pct": 19.58,
     "max_pct_at": 1798427483.2615938,
     "notified": [],
-    "samples": 33,
+    "samples": 34,
     "symbol": "DEWAR"
   },
   "L7HuBvxKax3K4cr3YFdL9AiZj7UiMc9pM97hkiwfobo": {
     "alert_ts": 1798413714.2858493,
     "entry_price_usd": 2.447e-05,
-    "last_check": 1798436192.5417314,
-    "last_pct": -72.99,
-    "last_price": 6.609e-06,
+    "last_check": 1798436884.997887,
+    "last_pct": -74.75,
+    "last_price": 6.179e-06,
     "max_pct": 140.58,
     "max_pct_at": 1798414770.8910365,
     "notified": [
@@ -48,16 +48,19 @@
       50.0,
       100.0
     ],
-    "samples": 35,
+    "samples": 36,
     "symbol": "FOBO"
   },
   "SNKYX2Lf3g146FMDXri48Cqi9cWi3SStbno74Ndpump": {
     "alert_ts": 1798436808.565987,
     "entry_price_usd": 3.352e-05,
+    "last_check": 1798436884.997887,
+    "last_pct": -7.52,
+    "last_price": 3.1e-05,
     "max_pct": 0.0,
     "max_pct_at": 1798436808.565987,
     "notified": [],
-    "samples": 0,
+    "samples": 1,
     "symbol": "BLOOD"
   }
 }
