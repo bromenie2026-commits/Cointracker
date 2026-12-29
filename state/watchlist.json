@@ -2,43 +2,43 @@
   "3C8UW8bKui6pvow7k62e1BDVeSmTPpq39nue5okvpump": {
     "alert_ts": 1798511259.3252673,
     "entry_price_usd": 4.204e-05,
-    "last_check": 1798543907.861433,
-    "last_pct": 16.2,
-    "last_price": 4.885e-05,
-    "max_pct": 16.2,
-    "max_pct_at": 1798543907.861433,
+    "last_check": 1798544512.2899866,
+    "last_pct": 18.39,
+    "last_price": 4.977e-05,
+    "max_pct": 18.39,
+    "max_pct_at": 1798544512.2899866,
     "notified": [],
-    "samples": 37,
+    "samples": 38,
     "symbol": "BERTCOIN"
   },
   "9PYSXuv2ovZLRA3KWxBtHGNCThsBEYgkiEbVJXpApump": {
     "alert_ts": 1798520340.2630339,
     "entry_price_usd": 7.115e-05,
-    "last_check": 1798543907.861433,
+    "last_check": 1798544512.2899866,
     "last_pct": 17.2,
     "last_price": 8.339e-05,
     "max_pct": 17.2,
-    "max_pct_at": 1798543907.861433,
+    "max_pct_at": 1798544512.2899866,
     "notified": [],
-    "samples": 24,
+    "samples": 25,
     "symbol": "ADPT"
   },
   "CN7oLbk8j6ANdbZ2yoTC9w2BPU74r11jhkZimka6DtUQ": {
     "alert_ts": 1798511274.2991116,
     "entry_price_usd": 0.000114,
-    "last_check": 1798543907.861433,
-    "last_pct": 3.51,
-    "last_price": 0.000118,
+    "last_check": 1798544512.2899866,
+    "last_pct": -0.53,
+    "last_price": 0.0001134,
     "max_pct": 3.51,
     "max_pct_at": 1798543907.861433,
     "notified": [],
-    "samples": 37,
+    "samples": 38,
     "symbol": "SQUEEZE"
   },
   "D4qoWpaUXhk8aD6HwewAjNGmPY67hXzPmpG97Et9pump": {
     "alert_ts": 1798516435.1265802,
     "entry_price_usd": 9.621e-05,
-    "last_check": 1798543907.861433,
+    "last_check": 1798544512.2899866,
     "last_pct": -98.74,
     "last_price": 1.214e-06,
     "max_pct": 49.15,
@@ -46,19 +46,19 @@
     "notified": [
       30.0
     ],
-    "samples": 29,
+    "samples": 30,
     "symbol": "CUPE"
   },
   "tbyJpEkVBWeDEsCLmrctGvtKCPRpKWARdTnhysepump": {
     "alert_ts": 1798516424.4414663,
     "entry_price_usd": 0.0001156,
-    "last_check": 1798543907.861433,
-    "last_pct": -15.59,
-    "last_price": 9.758e-05,
+    "last_check": 1798544512.2899866,
+    "last_pct": -19.27,
+    "last_price": 9.332e-05,
     "max_pct": 21.28,
     "max_pct_at": 1798538136.7676628,
     "notified": [],
-    "samples": 29,
+    "samples": 30,
     "symbol": "MALFOID"
   }
 }
