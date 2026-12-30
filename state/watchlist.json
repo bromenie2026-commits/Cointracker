@@ -2,67 +2,67 @@
   "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc": {
     "alert_ts": 1798629632.200488,
     "entry_price_usd": 0.0001001,
-    "last_check": 1798630090.4911816,
-    "last_pct": -5.0,
-    "last_price": 9.509e-05,
+    "last_check": 1798630694.9231622,
+    "last_pct": -3.87,
+    "last_price": 9.623e-05,
     "max_pct": 0.0,
     "max_pct_at": 1798629632.200488,
     "notified": [],
-    "samples": 1,
+    "samples": 2,
     "symbol": "PERC"
   },
   "8qBhCNYKGMriCcdjqjezggMMR22YrytV7mX4oPadpump": {
     "alert_ts": 1798600920.7834241,
     "entry_price_usd": 4.185e-05,
-    "last_check": 1798630090.4911816,
+    "last_check": 1798630694.9231622,
     "last_pct": 272.04,
     "last_price": 0.0001557,
     "max_pct": 272.04,
-    "max_pct_at": 1798630090.4911816,
+    "max_pct_at": 1798630694.9231622,
     "notified": [
       30.0,
       50.0,
       100.0
     ],
-    "samples": 34,
+    "samples": 35,
     "symbol": "GLORP"
   },
   "BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump": {
     "alert_ts": 1798596867.570986,
     "entry_price_usd": 0.0001474,
-    "last_check": 1798630090.4911816,
-    "last_pct": 22.05,
-    "last_price": 0.0001799,
+    "last_check": 1798630694.9231622,
+    "last_pct": 18.05,
+    "last_price": 0.000174,
     "max_pct": 47.15,
     "max_pct_at": 1798618548.4364042,
     "notified": [
       30.0
     ],
-    "samples": 40,
+    "samples": 41,
     "symbol": "QUINNIE"
   },
   "BWrLS6oLNidj8i8Sm8KgcuEBYRJ8kS3LyYELwGBR37xq": {
     "alert_ts": 1798612418.3630905,
     "entry_price_usd": 0.0001409,
-    "last_check": 1798630090.4911816,
-    "last_pct": -2.77,
-    "last_price": 0.000137,
+    "last_check": 1798630694.9231622,
+    "last_pct": -5.25,
+    "last_price": 0.0001335,
     "max_pct": 20.65,
     "max_pct_at": 1798613089.4965432,
     "notified": [],
-    "samples": 16,
+    "samples": 17,
     "symbol": "ZEC"
   },
   "F82FiXMAq1xdQcvTexxc63f1727RBUCaYNihf6GBXhmE": {
     "alert_ts": 1798620625.848548,
     "entry_price_usd": 0.0001607,
-    "last_check": 1798630090.4911816,
-    "last_pct": -11.45,
-    "last_price": 0.0001423,
+    "last_check": 1798630694.9231622,
+    "last_pct": -6.97,
+    "last_price": 0.0001495,
     "max_pct": 0.19,
     "max_pct_at": 1798620654.3026285,
     "notified": [],
-    "samples": 4,
+    "samples": 5,
     "symbol": "RUSHPAD"
   }
 }
