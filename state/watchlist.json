@@ -2,24 +2,24 @@
   "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc": {
     "alert_ts": 1798584057.7558098,
     "entry_price_usd": 9.095e-05,
-    "last_check": 1798617215.6366785,
-    "last_pct": 4.83,
-    "last_price": 9.534e-05,
+    "last_check": 1798617944.024864,
+    "last_pct": -0.55,
+    "last_price": 9.045e-05,
     "max_pct": 62.73,
     "max_pct_at": 1798586231.1909192,
     "notified": [
       30.0,
       50.0
     ],
-    "samples": 50,
+    "samples": 51,
     "symbol": "PERC"
   },
   "8qBhCNYKGMriCcdjqjezggMMR22YrytV7mX4oPadpump": {
     "alert_ts": 1798600920.7834241,
     "entry_price_usd": 4.185e-05,
-    "last_check": 1798617215.6366785,
-    "last_pct": 202.03,
-    "last_price": 0.0001264,
+    "last_check": 1798617944.024864,
+    "last_pct": 197.01,
+    "last_price": 0.0001243,
     "max_pct": 255.79,
     "max_pct_at": 1798609686.5921516,
     "notified": [
@@ -27,45 +27,45 @@
       50.0,
       100.0
     ],
-    "samples": 26,
+    "samples": 27,
     "symbol": "GLORP"
   },
   "8uJPBSaXhVc4dHwN2GCSv4s5guHfNTdg6x3WnPHfsFBk": {
     "alert_ts": 1798583977.5520642,
     "entry_price_usd": 2.739e-05,
-    "last_check": 1798617215.6366785,
-    "last_pct": -80.23,
-    "last_price": 5.416e-06,
+    "last_check": 1798617944.024864,
+    "last_pct": -80.6,
+    "last_price": 5.313e-06,
     "max_pct": 0.0,
     "max_pct_at": 1798583977.5520642,
     "notified": [],
-    "samples": 50,
+    "samples": 51,
     "symbol": "ETCHD"
   },
   "BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump": {
     "alert_ts": 1798596867.570986,
     "entry_price_usd": 0.0001474,
-    "last_check": 1798617215.6366785,
-    "last_pct": 38.74,
-    "last_price": 0.0002045,
+    "last_check": 1798617944.024864,
+    "last_pct": 33.58,
+    "last_price": 0.0001969,
     "max_pct": 41.45,
     "max_pct_at": 1798616611.1053107,
     "notified": [
       30.0
     ],
-    "samples": 32,
+    "samples": 33,
     "symbol": "QUINNIE"
   },
   "BWrLS6oLNidj8i8Sm8KgcuEBYRJ8kS3LyYELwGBR37xq": {
     "alert_ts": 1798612418.3630905,
     "entry_price_usd": 0.0001409,
-    "last_check": 1798617215.6366785,
-    "last_pct": -1.35,
-    "last_price": 0.000139,
+    "last_check": 1798617944.024864,
+    "last_pct": 14.83,
+    "last_price": 0.0001618,
     "max_pct": 20.65,
     "max_pct_at": 1798613089.4965432,
     "notified": [],
-    "samples": 8,
+    "samples": 9,
     "symbol": "ZEC"
   }
 }
