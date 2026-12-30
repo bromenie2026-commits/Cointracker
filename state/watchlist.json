@@ -2,51 +2,46 @@
   "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc": {
     "alert_ts": 1798629632.200488,
     "entry_price_usd": 0.0001001,
-    "last_check": 1798647202.7644198,
-    "last_pct": -13.92,
-    "last_price": 8.617e-05,
-    "max_pct": 6.19,
-    "max_pct_at": 1798631299.360211,
+    "last_check": 1798655988.5490093,
+    "last_pct": 24.18,
+    "last_price": 0.0001243,
+    "max_pct": 24.18,
+    "max_pct_at": 1798655988.5490093,
     "notified": [],
-    "samples": 27,
+    "samples": 28,
     "symbol": "PERC"
   },
-  "BWrLS6oLNidj8i8Sm8KgcuEBYRJ8kS3LyYELwGBR37xq": {
-    "alert_ts": 1798612418.3630905,
-    "entry_price_usd": 0.0001409,
-    "last_check": 1798647202.7644198,
-    "last_pct": 13.84,
-    "last_price": 0.0001604,
-    "max_pct": 30.94,
-    "max_pct_at": 1798644540.5727904,
-    "notified": [
-      30.0
-    ],
-    "samples": 42,
-    "symbol": "ZEC"
+  "5Mgb5QVcK7dLZ1QgNbeGRxYSkv61yYDAAFyy4dVqSky2": {
+    "alert_ts": 1798656048.8369741,
+    "entry_price_usd": 5.393e-05,
+    "max_pct": 0.0,
+    "max_pct_at": 1798656048.8369741,
+    "notified": [],
+    "samples": 0,
+    "symbol": "THESIS"
   },
   "EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX": {
     "alert_ts": 1798636388.0712907,
     "entry_price_usd": 0.0001568,
-    "last_check": 1798647202.7644198,
-    "last_pct": -38.71,
-    "last_price": 9.61e-05,
+    "last_check": 1798655988.5490093,
+    "last_pct": -45.84,
+    "last_price": 8.493e-05,
     "max_pct": 4.78,
     "max_pct_at": 1798637812.3744626,
     "notified": [],
-    "samples": 17,
+    "samples": 18,
     "symbol": "WOFL"
   },
   "F82FiXMAq1xdQcvTexxc63f1727RBUCaYNihf6GBXhmE": {
     "alert_ts": 1798620625.848548,
     "entry_price_usd": 0.0001607,
-    "last_check": 1798647202.7644198,
-    "last_pct": -10.95,
-    "last_price": 0.0001431,
+    "last_check": 1798655988.5490093,
+    "last_pct": -21.78,
+    "last_price": 0.0001257,
     "max_pct": 27.44,
     "max_pct_at": 1798641146.0994847,
     "notified": [],
-    "samples": 30,
+    "samples": 31,
     "symbol": "RUSHPAD"
   }
 }
