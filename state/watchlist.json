@@ -2,24 +2,24 @@
   "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc": {
     "alert_ts": 1798584057.7558098,
     "entry_price_usd": 9.095e-05,
-    "last_check": 1798610294.3291678,
-    "last_pct": 11.6,
-    "last_price": 0.0001015,
+    "last_check": 1798611072.0478938,
+    "last_pct": 9.66,
+    "last_price": 9.974e-05,
     "max_pct": 62.73,
     "max_pct_at": 1798586231.1909192,
     "notified": [
       30.0,
       50.0
     ],
-    "samples": 40,
+    "samples": 41,
     "symbol": "PERC"
   },
   "8qBhCNYKGMriCcdjqjezggMMR22YrytV7mX4oPadpump": {
     "alert_ts": 1798600920.7834241,
     "entry_price_usd": 4.185e-05,
-    "last_check": 1798610294.3291678,
-    "last_pct": 255.32,
-    "last_price": 0.0001487,
+    "last_check": 1798611072.0478938,
+    "last_pct": 241.46,
+    "last_price": 0.0001429,
     "max_pct": 255.79,
     "max_pct_at": 1798609686.5921516,
     "notified": [
@@ -27,45 +27,45 @@
       50.0,
       100.0
     ],
-    "samples": 16,
+    "samples": 17,
     "symbol": "GLORP"
   },
   "8uJPBSaXhVc4dHwN2GCSv4s5guHfNTdg6x3WnPHfsFBk": {
     "alert_ts": 1798583977.5520642,
     "entry_price_usd": 2.739e-05,
-    "last_check": 1798610294.3291678,
-    "last_pct": -75.27,
-    "last_price": 6.773e-06,
+    "last_check": 1798611072.0478938,
+    "last_pct": -75.63,
+    "last_price": 6.676e-06,
     "max_pct": 0.0,
     "max_pct_at": 1798583977.5520642,
     "notified": [],
-    "samples": 40,
+    "samples": 41,
     "symbol": "ETCHD"
   },
   "BDb5cvDZhuVd4PMnUk8KU9wGqc3DR2xhy4NTmAgSo6io": {
     "alert_ts": 1798569200.8961632,
     "entry_price_usd": 0.0001011,
-    "last_check": 1798610294.3291678,
+    "last_check": 1798611072.0478938,
     "last_pct": -98.26,
     "last_price": 1.762e-06,
     "max_pct": 0.0,
     "max_pct_at": 1798569200.8961632,
     "notified": [],
-    "samples": 62,
+    "samples": 63,
     "symbol": "20267"
   },
   "BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump": {
     "alert_ts": 1798596867.570986,
     "entry_price_usd": 0.0001474,
-    "last_check": 1798610294.3291678,
-    "last_pct": 28.77,
-    "last_price": 0.0001898,
+    "last_check": 1798611072.0478938,
+    "last_pct": 21.1,
+    "last_price": 0.0001785,
     "max_pct": 37.72,
     "max_pct_at": 1798607599.7738123,
     "notified": [
       30.0
     ],
-    "samples": 22,
+    "samples": 23,
     "symbol": "QUINNIE"
   }
 }
