@@ -1,4 +1,13 @@
 {
+  "4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump": {
+    "alert_ts": 1798677077.4734237,
+    "entry_price_usd": 0.0001628,
+    "max_pct": 0.0,
+    "max_pct_at": 1798677077.4734237,
+    "notified": [],
+    "samples": 0,
+    "symbol": "mimbo"
+  },
   "5Mgb5QVcK7dLZ1QgNbeGRxYSkv61yYDAAFyy4dVqSky2": {
     "alert_ts": 1798656048.8369741,
     "entry_price_usd": 5.393e-05,
@@ -34,5 +43,14 @@
     "notified": [],
     "samples": 48,
     "symbol": "WOFL"
+  },
+  "H74pv91Efjav9aEhgrMK4T4phzChPg1XjTXTSkQgws74": {
+    "alert_ts": 1798677002.1220841,
+    "entry_price_usd": 2.96e-05,
+    "max_pct": 0.0,
+    "max_pct_at": 1798677002.1220841,
+    "notified": [],
+    "samples": 0,
+    "symbol": "BLOCK"
   }
 }
