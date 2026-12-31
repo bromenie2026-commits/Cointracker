@@ -632,15 +632,6 @@
     "tx_per_min": 11.56,
     "vol_mc_ratio": 16.8309
   },
-  "28NPnhzZ1tnp4XA8hQF6RMx2xSzyFct8DoVinAcLpump": {
-    "avg_trade_eur": 30.3,
-    "holders": 278,
-    "liquidity_eur": 2021.31,
-    "marketcap_eur": 2630.6,
-    "ts": 1796144418.9073389,
-    "tx_per_min": 19.31,
-    "vol_mc_ratio": 24.4761
-  },
   "28PhZw4fSJKHUcfgUQcUZDG6xKuScWKKiMnUS3kjpump": {
     "avg_trade_eur": 39.21,
     "holders": 167,
@@ -1641,13 +1632,13 @@
     "vol_mc_ratio": 22.315
   },
   "2JoDV5dfDCzUkweESMfA1WYfKbSWgAjJ78BdK5x2pump": {
-    "avg_trade_eur": 19.0,
-    "holders": 1862,
-    "liquidity_eur": 5977.64,
-    "marketcap_eur": 11786.24,
-    "ts": 1798735277.8713098,
-    "tx_per_min": 230.57,
-    "vol_mc_ratio": 12.1193
+    "avg_trade_eur": 18.84,
+    "holders": 1782,
+    "liquidity_eur": 3337.14,
+    "marketcap_eur": 4606.42,
+    "ts": 1798736607.0193636,
+    "tx_per_min": 145.86,
+    "vol_mc_ratio": 32.6632
   },
   "2JvAC1nNUa8wKWohcMJST6rzCkg3pdxXsSZxL1w4pump": {
     "holders": 7,
@@ -2272,6 +2263,15 @@
     "holders": 2,
     "liquidity_eur": 0.0,
     "ts": 1797524455.0499058
+  },
+  "2agwTzDQ2hUubnfS8FnoSpbkedvU2zzXp5nj7ZPGCjx2": {
+    "avg_trade_eur": 4.84,
+    "holders": 5,
+    "liquidity_eur": 789.21,
+    "marketcap_eur": 1112.48,
+    "ts": 1798736595.7308416,
+    "tx_per_min": 5.75,
+    "vol_mc_ratio": 0.4613
   },
   "2b95VpWdCN7QsR6LfjEJB7TBQ3wWvvTCAwypEsqHpump": {
     "avg_trade_eur": 22.74,
@@ -3762,13 +3762,13 @@
     "vol_mc_ratio": 2.8669
   },
   "362qscz6Si95jiFBU4Y68bUbtUecX3mdgntdhGj7pump": {
-    "avg_trade_eur": 25.3,
-    "holders": 546,
-    "liquidity_eur": 1997.37,
-    "marketcap_eur": 2764.35,
-    "ts": 1798735291.08619,
-    "tx_per_min": 32.84,
-    "vol_mc_ratio": 34.8424
+    "avg_trade_eur": 25.28,
+    "holders": 527,
+    "liquidity_eur": 1997.3,
+    "marketcap_eur": 2821.92,
+    "ts": 1798736625.716169,
+    "tx_per_min": 27.61,
+    "vol_mc_ratio": 34.1809
   },
   "365J8N3c3KqdyzbGrr3VnarXSYAoT6dJN8HpbWuxpump": {
     "avg_trade_eur": 21.71,
@@ -4191,13 +4191,13 @@
     "vol_mc_ratio": 13.1385
   },
   "3E3zxBfR6jdptg2nRE9adVA4xRNzJNLAzZdFjup8pump": {
-    "avg_trade_eur": 32.71,
-    "holders": 133,
-    "liquidity_eur": 1254.82,
-    "marketcap_eur": 1555.29,
-    "ts": 1798735283.250315,
-    "tx_per_min": 9.63,
-    "vol_mc_ratio": 18.2358
+    "avg_trade_eur": 32.68,
+    "holders": 132,
+    "liquidity_eur": 1254.91,
+    "marketcap_eur": 1543.35,
+    "ts": 1798736620.006717,
+    "tx_per_min": 7.73,
+    "vol_mc_ratio": 18.3798
   },
   "3EGCv54U9vs57e5MjpCAJwCjXr4TRV2m7SXnCaospump": {
     "avg_trade_eur": 1.09,
@@ -6554,13 +6554,13 @@
     "vol_mc_ratio": 4.1586
   },
   "42kWTfyA2SjMBc96Tt3Lm3umQTbaLYuMrRtfzxdnpump": {
-    "avg_trade_eur": 28.3,
-    "holders": 95,
-    "liquidity_eur": 3097.46,
-    "marketcap_eur": 5927.36,
-    "ts": 1798735346.0435874,
-    "tx_per_min": 0.44,
-    "vol_mc_ratio": 2.1293
+    "avg_trade_eur": 27.91,
+    "holders": 97,
+    "liquidity_eur": 2969.52,
+    "marketcap_eur": 5325.64,
+    "ts": 1798736669.2409945,
+    "tx_per_min": 0.46,
+    "vol_mc_ratio": 2.5103
   },
   "42obczZ5kJpSpyqUGpvvo9f4up6Csvk6pXbQmtXKpump": {
     "avg_trade_eur": 24.55,
@@ -7073,7 +7073,7 @@
     "holders": 2,
     "liquidity_eur": 1285.42,
     "marketcap_eur": 1908.91,
-    "ts": 1798735370.4012258,
+    "ts": 1798736687.4964774,
     "tx_per_min": 0.17,
     "vol_mc_ratio": 0.2763
   },
@@ -7166,15 +7166,6 @@
     "ts": 1797924754.4165711,
     "tx_per_min": 1.31,
     "vol_mc_ratio": 15.1028
-  },
-  "4DjkUxbxC3eHJarVNFCSh3xKs4tKPJs7ocWY1NHL3VD9": {
-    "avg_trade_eur": 22.38,
-    "holders": 80,
-    "liquidity_eur": 2276.0,
-    "marketcap_eur": 1878.25,
-    "ts": 1796144460.199069,
-    "tx_per_min": 0.68,
-    "vol_mc_ratio": 10.9956
   },
   "4Dt735TWZuCvXj6vTr51DGmTb7aeAip1P64RTNG5pump": {
     "avg_trade_eur": 24.59,
@@ -7636,14 +7627,14 @@
     "holders": 1,
     "liquidity_eur": 1206.46,
     "marketcap_eur": 1507.73,
-    "ts": 1798735364.5334358,
+    "ts": 1798736684.0274682,
     "vol_mc_ratio": 0.0212
   },
   "4NDCS9P1bjJsMZRY4KEew4g9ejaDFCvvB34UUqCGpump": {
     "holders": 1,
     "liquidity_eur": 1198.51,
     "marketcap_eur": 1507.73,
-    "ts": 1798735360.4972541,
+    "ts": 1798736680.2785056,
     "vol_mc_ratio": 0.0071
   },
   "4NTZdkXVUV2b2hoVW7gBhtGfUAieTZYYiWrdZnk6pump": {
@@ -8112,13 +8103,13 @@
     "vol_mc_ratio": 12.9846
   },
   "4Y86oodM3ef3fL4mrwWVxkgtdzSQS6K2sbD7Dde8pump": {
-    "avg_trade_eur": 31.58,
-    "holders": 516,
-    "liquidity_eur": 8893.26,
-    "marketcap_eur": 24839.45,
-    "ts": 1798735280.6663845,
-    "tx_per_min": 36.67,
-    "vol_mc_ratio": 2.0454
+    "avg_trade_eur": 31.88,
+    "holders": 515,
+    "liquidity_eur": 7077.63,
+    "marketcap_eur": 16580.73,
+    "ts": 1798736609.2603955,
+    "tx_per_min": 26.81,
+    "vol_mc_ratio": 3.4031
   },
   "4Y986cUPHXwRYwJge73DVYx3S71F16o5kM2x9ibPpump": {
     "avg_trade_eur": 32.42,
@@ -8330,15 +8321,6 @@
     "tx_per_min": 33.95,
     "vol_mc_ratio": 51.4518
   },
-  "4d3hHcbE3r5tcddJPYKjZEK6vjLdhuF1vB59NmQbRBKm": {
-    "avg_trade_eur": 31.95,
-    "holders": 671,
-    "liquidity_eur": 8099.28,
-    "marketcap_eur": 12564.22,
-    "ts": 1796144420.1073062,
-    "tx_per_min": 38.23,
-    "vol_mc_ratio": 11.2885
-  },
   "4dCcxSwX1VgugJpws9SNGm8ciCWipbRkz4vNyY53Nngu": {
     "avg_trade_eur": 1.66,
     "holders": 3,
@@ -8407,15 +8389,6 @@
     "ts": 1797855744.108876,
     "tx_per_min": 2.72,
     "vol_mc_ratio": 8.9584
-  },
-  "4ebmv2VvbSrKhis7Hxu21XFMeHNVUTEoLHkAWZX2pump": {
-    "avg_trade_eur": 27.91,
-    "holders": 65,
-    "liquidity_eur": 1756.51,
-    "marketcap_eur": 1916.81,
-    "ts": 1796144446.7304437,
-    "tx_per_min": 1.35,
-    "vol_mc_ratio": 19.8321
   },
   "4eidqpPhSqeqhCSoRn2zHMU3HvMWzyHdrxFYMHjnpuqa": {
     "avg_trade_eur": 27.89,
@@ -8728,13 +8701,13 @@
     "vol_mc_ratio": 2.7307
   },
   "4nGxR8trhmpHZ4miZ7t9rdcuuHMivyBQnQWRVBWZpump": {
-    "avg_trade_eur": 24.66,
-    "holders": 172,
-    "liquidity_eur": 1885.32,
-    "marketcap_eur": 2602.31,
-    "ts": 1798735312.511166,
-    "tx_per_min": 3.53,
-    "vol_mc_ratio": 12.8765
+    "avg_trade_eur": 24.63,
+    "holders": 169,
+    "liquidity_eur": 1865.27,
+    "marketcap_eur": 2525.7,
+    "ts": 1798736643.5038202,
+    "tx_per_min": 3.35,
+    "vol_mc_ratio": 13.2794
   },
   "4nVC2effhm8kp254o1AF5BXJdpv5JSfffzA5nKEfpump": {
     "avg_trade_eur": 29.99,
@@ -8820,8 +8793,8 @@
     "holders": 3,
     "liquidity_eur": 70.37,
     "marketcap_eur": 42.48,
-    "ts": 1798735318.577746,
-    "tx_per_min": 0.32,
+    "ts": 1798736647.889485,
+    "tx_per_min": 0.31,
     "vol_mc_ratio": 7.6505
   },
   "4oqVRgf99qkTm5dxUhcLuJCBNNS4Jh2CZHGNCPd937HY": {
@@ -9074,13 +9047,13 @@
     "vol_mc_ratio": 10.9106
   },
   "4uRqhraxcZyKHM31Gge3un5QHTXztWzfLDVcANKupump": {
-    "avg_trade_eur": 22.43,
-    "holders": 927,
-    "liquidity_eur": 1968.57,
-    "marketcap_eur": 2222.94,
-    "ts": 1798735311.2388318,
-    "tx_per_min": 10.57,
-    "vol_mc_ratio": 31.2764
+    "avg_trade_eur": 22.4,
+    "holders": 862,
+    "liquidity_eur": 1960.54,
+    "marketcap_eur": 2211.93,
+    "ts": 1798736642.3541572,
+    "tx_per_min": 9.84,
+    "vol_mc_ratio": 31.4345
   },
   "4uV6MUjrjH6uJkM1kHEWDr5B3d8gfDR9dFtxaK3nEyMQ": {
     "avg_trade_eur": 14.38,
@@ -9863,13 +9836,13 @@
     "vol_mc_ratio": 4.6195
   },
   "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump": {
-    "avg_trade_eur": 30.04,
-    "holders": 4897,
-    "liquidity_eur": 33683.52,
-    "marketcap_eur": 257338.53,
-    "ts": 1798735282.6653197,
-    "tx_per_min": 380.4,
-    "vol_mc_ratio": 3.5634
+    "avg_trade_eur": 31.07,
+    "holders": 5220,
+    "liquidity_eur": 24625.83,
+    "marketcap_eur": 137728.44,
+    "ts": 1798736619.251498,
+    "tx_per_min": 340.74,
+    "vol_mc_ratio": 7.8814
   },
   "5CBZxgwGcQ1NcFrK5oStzdzTG3YLqrjdGP4mjZs2pump": {
     "avg_trade_eur": 23.93,
@@ -9926,13 +9899,13 @@
     "vol_mc_ratio": 0.1846
   },
   "5D2k2qDJ2n158jKZR7z7vUAeRhxpVc92PzjLgpRmpump": {
-    "avg_trade_eur": 11.29,
-    "holders": 1061,
-    "liquidity_eur": 14313.52,
-    "marketcap_eur": 54424.77,
-    "ts": 1798735276.4657788,
-    "tx_per_min": 358.67,
-    "vol_mc_ratio": 2.223
+    "avg_trade_eur": 8.63,
+    "holders": 256,
+    "liquidity_eur": 1172.17,
+    "marketcap_eur": 1134.86,
+    "ts": 1798736606.2137454,
+    "tx_per_min": 373.7,
+    "vol_mc_ratio": 147.8944
   },
   "5DBaRr6Bs2MH6ENbt3hH4P22NY3dxm2j6bfxfWSepump": {
     "avg_trade_eur": 31.15,
@@ -11107,10 +11080,10 @@
   "5fEmihyj5UYT3qeGq5K6fe12Wc4KkR9ieHyCvV31pump": {
     "avg_trade_eur": 23.5,
     "holders": 21,
-    "liquidity_eur": 1720.82,
+    "liquidity_eur": 1723.16,
     "marketcap_eur": 1813.17,
-    "ts": 1798735345.7572796,
-    "tx_per_min": 0.13,
+    "ts": 1798736668.642159,
+    "tx_per_min": 0.12,
     "vol_mc_ratio": 1.4645
   },
   "5g43KNC1Yu8oQYherhBrBhsyR7DRjVxzaUGFpenNpump": {
@@ -12068,15 +12041,6 @@
     "tx_per_min": 9.39,
     "vol_mc_ratio": 1.8042
   },
-  "63jXydJKhvTUpSECBkBMAunYRmJinQGsRcucduXepump": {
-    "avg_trade_eur": 25.17,
-    "holders": 36,
-    "liquidity_eur": 1.29,
-    "marketcap_eur": 2799.58,
-    "ts": 1796144449.1316495,
-    "tx_per_min": 0.37,
-    "vol_mc_ratio": 4.0642
-  },
   "63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump": {
     "avg_trade_eur": 23.95,
     "holders": 5305,
@@ -12588,6 +12552,15 @@
     "ts": 1798074284.4962392,
     "tx_per_min": 54.92,
     "vol_mc_ratio": 56.8725
+  },
+  "6EXswafTjeCoJ89Fcuu7Zhkq4NFuixWq2rmQibphpump": {
+    "avg_trade_eur": 52.46,
+    "holders": 1665,
+    "liquidity_eur": 26007.82,
+    "marketcap_eur": 160327.52,
+    "ts": 1798736600.714282,
+    "tx_per_min": 26.87,
+    "vol_mc_ratio": 0.5213
   },
   "6EntUucwhf249qhhhssqDuQrDr4adw2KkfGHZSzXpump": {
     "avg_trade_eur": 27.2,
@@ -13283,11 +13256,11 @@
   "6XFLD2pyihwUa9UXgvQ4CuAFihSa2MH7mG8UYP3Dpump": {
     "avg_trade_eur": 13.79,
     "holders": 251,
-    "liquidity_eur": 1185.93,
-    "marketcap_eur": 1140.37,
-    "ts": 1798735288.7192824,
-    "tx_per_min": 145.58,
-    "vol_mc_ratio": 186.6114
+    "liquidity_eur": 1199.99,
+    "marketcap_eur": 1155.96,
+    "ts": 1798736624.3155482,
+    "tx_per_min": 120.32,
+    "vol_mc_ratio": 184.0938
   },
   "6XdQyYSaA3gXcDsVz3RjS7xBhmyqSDMevcs4k4A8Fg4S": {
     "avg_trade_eur": 24.22,
@@ -13753,9 +13726,9 @@
     "vol_mc_ratio": 119.7654
   },
   "6h9WLz1pbhVCrbjkUnkRNHH1wXF6cFn5dxcaHut5pump": {
-    "holders": 9,
+    "holders": 11,
     "liquidity_eur": 0.0,
-    "ts": 1798735339.6610398,
+    "ts": 1798736667.777897,
     "tx_per_min": 0.03
   },
   "6hDKkafFCxUKZrAPBy8ZBnEPdcxh8hFrGNk5oozGpump": {
@@ -14890,6 +14863,15 @@
     "ts": 1797112232.6438231,
     "tx_per_min": 1.82,
     "vol_mc_ratio": 0.9067
+  },
+  "79SbVrxfrg6CSYs4WPSTyMX4vM8cZtgNri2Td1sgpump": {
+    "avg_trade_eur": 28.69,
+    "holders": 383,
+    "liquidity_eur": 2793.7,
+    "marketcap_eur": 3908.65,
+    "ts": 1798736596.653973,
+    "tx_per_min": 49.35,
+    "vol_mc_ratio": 12.1245
   },
   "79gx9tj7eSgNJHvCKZPSSzZD51dAL96RDHxcatLVpump": {
     "holders": 204,
@@ -16602,7 +16584,7 @@
     "holders": 904,
     "liquidity_eur": 18.29,
     "marketcap_eur": 2204313.76,
-    "ts": 1798735300.4358804
+    "ts": 1798736631.8292515
   },
   "7r4bqibjoyejnxguUjFVyGng9MHPnGnLkBHHVTEopump": {
     "avg_trade_eur": 17.06,
@@ -16614,13 +16596,13 @@
     "vol_mc_ratio": 31.1153
   },
   "7r7WxYa7yxfgQ6WAQmwv2og15R5b9wPv5w5jn4e3pump": {
-    "avg_trade_eur": 14.42,
-    "holders": 22338,
-    "liquidity_eur": 10703.62,
-    "marketcap_eur": 33700.0,
-    "ts": 1798735311.039769,
-    "tx_per_min": 65.99,
-    "vol_mc_ratio": 6.1143
+    "avg_trade_eur": 14.24,
+    "holders": 22855,
+    "liquidity_eur": 10008.02,
+    "marketcap_eur": 29679.82,
+    "ts": 1798736642.1091256,
+    "tx_per_min": 62.68,
+    "vol_mc_ratio": 7.1817
   },
   "7r8BHAyyAdvkYEsa2M72EW86Ni9NQFv9SbopNrVWpump": {
     "avg_trade_eur": 23.23,
@@ -16838,7 +16820,7 @@
     "holders": 2,
     "liquidity_eur": 593.87,
     "marketcap_eur": 523.14,
-    "ts": 1798735353.1753097,
+    "ts": 1798736674.4537299,
     "tx_per_min": 0.03,
     "vol_mc_ratio": 0.2015
   },
@@ -18080,7 +18062,7 @@
     "holders": 2,
     "liquidity_eur": 10.27,
     "marketcap_eur": 5.57,
-    "ts": 1798735375.9133868,
+    "ts": 1798736691.2569046,
     "tx_per_min": 0.16,
     "vol_mc_ratio": 37.6639
   },
@@ -18741,15 +18723,6 @@
     "ts": 1798490171.1827073,
     "vol_mc_ratio": 0.3118
   },
-  "8dqDUyLorLowmvoZkTaqH4GZGy7kjgJC2sAizLhCDfHU": {
-    "avg_trade_eur": 42.29,
-    "holders": 740,
-    "liquidity_eur": 12996.52,
-    "marketcap_eur": 34121.1,
-    "ts": 1796144406.8545692,
-    "tx_per_min": 29.56,
-    "vol_mc_ratio": 1.9522
-  },
   "8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump": {
     "avg_trade_eur": 23.98,
     "holders": 0,
@@ -18960,15 +18933,6 @@
     "ts": 1798555164.2704513,
     "tx_per_min": 204.43,
     "vol_mc_ratio": 130.4595
-  },
-  "8if22BoTncd4Cfoz4UgTixfDtKQPGmdSPQwNZ1qGcrow": {
-    "avg_trade_eur": 26.87,
-    "holders": 577,
-    "liquidity_eur": 7561.17,
-    "marketcap_eur": 15866.97,
-    "ts": 1796144431.6495955,
-    "tx_per_min": 37.34,
-    "vol_mc_ratio": 7.6124
   },
   "8ihBAZy7E5szsEm4KKi2HeRti3eVqSCv1bzSYZHQpump": {
     "avg_trade_eur": 22.27,
@@ -19204,15 +19168,6 @@
     "tx_per_min": 4.62,
     "vol_mc_ratio": 11.1979
   },
-  "8psfjWzZQBLa7vGpBDkYN8EnLbrG1u4GhjKKXpMDpump": {
-    "avg_trade_eur": 32.09,
-    "holders": 651,
-    "liquidity_eur": 14324.7,
-    "marketcap_eur": 50088.07,
-    "ts": 1796144418.1706553,
-    "tx_per_min": 29.31,
-    "vol_mc_ratio": 1.073
-  },
   "8q6anVjAfJZaoWm7tanEpP1DW6nfvZFQyBci2QeKpump": {
     "avg_trade_eur": 16.83,
     "holders": 460,
@@ -19338,15 +19293,6 @@
     "ts": 1797717465.8815684,
     "tx_per_min": 15.15,
     "vol_mc_ratio": 162.6492
-  },
-  "8rzyfynapRpprpH15wQ7ULLBLcsjaBrfaKnxAn1ypump": {
-    "avg_trade_eur": 35.45,
-    "holders": 230,
-    "liquidity_eur": 5325.44,
-    "marketcap_eur": 16682.98,
-    "ts": 1796144393.5211115,
-    "tx_per_min": 49.0,
-    "vol_mc_ratio": 1.681
   },
   "8sBkmvNB2fxy3neMyFGTxwXLMxXaTDmLvyLVmVtypump": {
     "avg_trade_eur": 17.56,
@@ -20177,15 +20123,6 @@
     "ts": 1798569205.784153,
     "tx_per_min": 9.23,
     "vol_mc_ratio": 4.0998
-  },
-  "9Cvi9d79jZP9XvQbGdUooCUkLWQLmsmhWBWirfvCpump": {
-    "avg_trade_eur": 30.14,
-    "holders": 165,
-    "liquidity_eur": 1924.41,
-    "marketcap_eur": 1933.83,
-    "ts": 1796144394.8584287,
-    "tx_per_min": 22.54,
-    "vol_mc_ratio": 15.1005
   },
   "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": {
     "avg_trade_eur": 8.39,
@@ -22363,15 +22300,6 @@
     "tx_per_min": 9.46,
     "vol_mc_ratio": 5.7315
   },
-  "A3UEQSv2uNmNuM8ub9vFEPsPMmyvUCUqxtJNbD9xpump": {
-    "avg_trade_eur": 2.91,
-    "holders": 1,
-    "liquidity_eur": 910.76,
-    "marketcap_eur": 811.73,
-    "ts": 1796144448.8173344,
-    "tx_per_min": 0.03,
-    "vol_mc_ratio": 0.1077
-  },
   "A3UNUhTT8U7aiqtgKRvSxYi879q4TwvchWtvcyEfpump": {
     "avg_trade_eur": 21.17,
     "holders": 608,
@@ -22749,15 +22677,6 @@
     "tx_per_min": 49.08,
     "vol_mc_ratio": 212.0322
   },
-  "ACRpLggShPRZ5JJx82awLDdLiar8zgts3XBbcnWMpump": {
-    "avg_trade_eur": 33.6,
-    "holders": 43,
-    "liquidity_eur": 1895.7,
-    "marketcap_eur": 2214.55,
-    "ts": 1796144434.8128996,
-    "tx_per_min": 1.57,
-    "vol_mc_ratio": 14.1571
-  },
   "ACTP91Zp8jw2rpA9SPnPSdQfpHd6oTZo4pCf5T8Kpump": {
     "avg_trade_eur": 23.95,
     "holders": 71,
@@ -23065,13 +22984,13 @@
     "vol_mc_ratio": 20.3083
   },
   "AL1tEWNWANGmtXLGk1cVj3x9bsP3H54U35Mfu1vVLAMo": {
-    "avg_trade_eur": 43.38,
-    "holders": 115,
+    "avg_trade_eur": 43.5,
+    "holders": 116,
     "liquidity_eur": 0.0,
-    "marketcap_eur": 7741.35,
-    "ts": 1798735281.5233717,
-    "tx_per_min": 7.89,
-    "vol_mc_ratio": 2.4712
+    "marketcap_eur": 4906.39,
+    "ts": 1798736612.63539,
+    "tx_per_min": 6.44,
+    "vol_mc_ratio": 4.4597
   },
   "AL9gLu3zdwynEoLYY8L4LGB7ymYYhviytUvCcKbzpump": {
     "avg_trade_eur": 19.74,
@@ -23090,15 +23009,6 @@
     "ts": 1798195973.6591291,
     "tx_per_min": 209.84,
     "vol_mc_ratio": 6.6099
-  },
-  "ALZ5qeUraPC7pCdBp2XEu31k9sPXYp5PAimp3HD7pump": {
-    "avg_trade_eur": 79.23,
-    "holders": 580,
-    "liquidity_eur": 1894.27,
-    "marketcap_eur": 1627.52,
-    "ts": 1796144432.3863199,
-    "tx_per_min": 48.24,
-    "vol_mc_ratio": 662.3018
   },
   "ALdmK86RbchcapwGqYwtbiNjYVo6uqs9zia51Vj4pump": {
     "avg_trade_eur": 27.2,
@@ -23837,7 +23747,7 @@
     "holders": 3,
     "liquidity_eur": 43.73,
     "marketcap_eur": 9.68,
-    "ts": 1798735326.2601688,
+    "ts": 1798736653.1374846,
     "tx_per_min": 0.13,
     "vol_mc_ratio": 15.8635
   },
@@ -23897,11 +23807,11 @@
   },
   "AdTNAdnJ1fwsWm2xbVxkszSJHqYvcj9VMY7UDuqppump": {
     "avg_trade_eur": 27.11,
-    "holders": 106,
+    "holders": 102,
     "liquidity_eur": 1486.96,
     "marketcap_eur": 1893.37,
-    "ts": 1798735290.422106,
-    "tx_per_min": 8.27,
+    "ts": 1798736625.1806931,
+    "tx_per_min": 6.94,
     "vol_mc_ratio": 13.702
   },
   "AdV7Hx6peVCheoD2Xm57kZzNNGsuERNkunGRdVCiPk2v": {
@@ -25058,15 +24968,6 @@
     "tx_per_min": 1.67,
     "vol_mc_ratio": 1.8989
   },
-  "B5CAEE1zt4LahWSdBiixZBVPWoMVHbC2AwyC5ZDnpump": {
-    "avg_trade_eur": 40.57,
-    "holders": 137,
-    "liquidity_eur": 4475.48,
-    "marketcap_eur": 8562.2,
-    "ts": 1796144460.6079001,
-    "tx_per_min": 0.48,
-    "vol_mc_ratio": 3.2885
-  },
   "B5QhfefDKXs4WBhT87MiyQxwDeDGJ34C6J5H5kT5pump": {
     "avg_trade_eur": 44.2,
     "holders": 239,
@@ -25075,6 +24976,15 @@
     "ts": 1796751733.321231,
     "tx_per_min": 5.63,
     "vol_mc_ratio": 3.806
+  },
+  "B5VZ9oP71UFjQUHLb2Hd4EgXBLGyNUgLDzbnUjk4KF27": {
+    "avg_trade_eur": 12.43,
+    "holders": 4,
+    "liquidity_eur": 1209.05,
+    "marketcap_eur": 1648.8,
+    "ts": 1798736599.0290937,
+    "tx_per_min": 0.98,
+    "vol_mc_ratio": 0.2563
   },
   "B5hLR9k5tc9jZwf7yqFD7XuAqqrQ7LRNTPxDsXk6book": {
     "avg_trade_eur": 28.51,
@@ -25741,13 +25651,13 @@
     "vol_mc_ratio": 10.9745
   },
   "BKirAEGwnrH6w2n5xbZZN7H6MFQrp3x2JnpTDAYBtrnh": {
-    "avg_trade_eur": 27.37,
-    "holders": 794,
-    "liquidity_eur": 5651.43,
-    "marketcap_eur": 10868.81,
-    "ts": 1798735315.928763,
-    "tx_per_min": 15.47,
-    "vol_mc_ratio": 15.1817
+    "avg_trade_eur": 27.5,
+    "holders": 793,
+    "liquidity_eur": 5810.28,
+    "marketcap_eur": 11379.82,
+    "ts": 1798736644.678527,
+    "tx_per_min": 14.74,
+    "vol_mc_ratio": 14.6778
   },
   "BKvTbsi5UaqDKVHgzgZVecZTDiRTYQHv6Bzzis8hpump": {
     "avg_trade_eur": 22.29,
@@ -26441,13 +26351,13 @@
     "tx_per_min": 24.58
   },
   "BZTfEfV1dEMymDpmYyxPJBTHRVPyEGtxh1vqyiZupump": {
-    "avg_trade_eur": 26.69,
-    "holders": 227,
-    "liquidity_eur": 1382.29,
-    "marketcap_eur": 1630.34,
-    "ts": 1798735287.9071171,
-    "tx_per_min": 14.86,
-    "vol_mc_ratio": 24.2616
+    "avg_trade_eur": 26.65,
+    "holders": 216,
+    "liquidity_eur": 1288.44,
+    "marketcap_eur": 1628.33,
+    "ts": 1798736623.0343053,
+    "tx_per_min": 12.17,
+    "vol_mc_ratio": 24.292
   },
   "BZWgLuTVz43fprMV1my4DbQR8qfNLt6tuPoPHMVY5R5R": {
     "avg_trade_eur": 28.86,
@@ -26495,11 +26405,11 @@
     "vol_mc_ratio": 12.6669
   },
   "Ba7tXKveHc2HmC6U5iAF1kkefaxDU5YZnvm52NHis5re": {
-    "avg_trade_eur": 14914.26,
+    "avg_trade_eur": 14567.59,
     "holders": 124,
-    "liquidity_eur": 31337270.89,
+    "liquidity_eur": 31337270.9,
     "marketcap_eur": 31482515.6,
-    "ts": 1798735376.7051823,
+    "ts": 1798736694.2558649,
     "tx_per_min": 0.09,
     "vol_mc_ratio": 0.0597
   },
@@ -26619,15 +26529,6 @@
     "ts": 1797105673.7685378,
     "tx_per_min": 39.32,
     "vol_mc_ratio": 9.0932
-  },
-  "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump": {
-    "avg_trade_eur": 18.39,
-    "holders": 1640,
-    "liquidity_eur": 20080.89,
-    "marketcap_eur": 84329.36,
-    "ts": 1796144471.8966095,
-    "tx_per_min": 6.16,
-    "vol_mc_ratio": 1.9336
   },
   "BeFh3eFuBZDLy3CWfHSQV4hCngqUuzMWYtg91eHbpump": {
     "avg_trade_eur": 20.2,
@@ -28415,6 +28316,15 @@
     "tx_per_min": 4.38,
     "vol_mc_ratio": 5.5975
   },
+  "CHnAHUjXFY85wfd67QcyLobkFvhcMg6nfQ7wfnoqpump": {
+    "avg_trade_eur": 16.14,
+    "holders": 956,
+    "liquidity_eur": 23989.71,
+    "marketcap_eur": 155825.69,
+    "ts": 1798736596.0541725,
+    "tx_per_min": 267.06,
+    "vol_mc_ratio": 0.7747
+  },
   "CJ9CNJqif313HWreXHAomuB4uASrcYEYuZsQCY98pump": {
     "avg_trade_eur": 28.94,
     "holders": 342,
@@ -29636,13 +29546,13 @@
     "vol_mc_ratio": 2.2752
   },
   "CnJRuVQacTp2cz3p2wGu9DNtoHQWRGWMbij3w5w5pump": {
-    "avg_trade_eur": 26.31,
-    "holders": 134,
-    "liquidity_eur": 1771.11,
-    "marketcap_eur": 2621.71,
-    "ts": 1798735288.4869068,
-    "tx_per_min": 11.66,
-    "vol_mc_ratio": 11.7696
+    "avg_trade_eur": 26.27,
+    "holders": 130,
+    "liquidity_eur": 1897.59,
+    "marketcap_eur": 2486.35,
+    "ts": 1798736623.4394624,
+    "tx_per_min": 9.58,
+    "vol_mc_ratio": 12.4361
   },
   "CnqY5KYYoyRsZ4rHj8Urv8af4eRVgGX2XFbothFSpump": {
     "avg_trade_eur": 11.11,
@@ -30216,13 +30126,13 @@
     "vol_mc_ratio": 3.8277
   },
   "D275Mx7qRY46gFZDVcHFBjwzaetyXdRgQyY1AxY9KjKt": {
-    "avg_trade_eur": 31.53,
-    "holders": 365,
-    "liquidity_eur": 4195.61,
-    "marketcap_eur": 2954.21,
-    "ts": 1798735292.716001,
-    "tx_per_min": 13.9,
-    "vol_mc_ratio": 21.0025
+    "avg_trade_eur": 31.65,
+    "holders": 347,
+    "liquidity_eur": 4265.59,
+    "marketcap_eur": 2791.11,
+    "ts": 1798736626.3136485,
+    "tx_per_min": 12.07,
+    "vol_mc_ratio": 22.4173
   },
   "D2EHj2NzKguGZFt8MKqoct46WQtFiM2gb68RbfamZHtH": {
     "avg_trade_eur": 36.24,
@@ -30266,15 +30176,6 @@
     "marketcap_eur": 1611.06,
     "ts": 1798157346.4495223,
     "vol_mc_ratio": 0.0022
-  },
-  "D3SHLbGUwJBL8qc3UtKvC5Z25TxZKgS3j7WLz37zpump": {
-    "avg_trade_eur": 30.54,
-    "holders": 97,
-    "liquidity_eur": 1573.36,
-    "marketcap_eur": 1972.07,
-    "ts": 1796144447.297619,
-    "tx_per_min": 1.11,
-    "vol_mc_ratio": 17.5017
   },
   "D41ACMWr9pf8hi41VDQCadp8JgeCycu2BktjzNV94L2E": {
     "avg_trade_eur": 28.9,
@@ -30375,11 +30276,11 @@
   },
   "D6GEHfvRJpaDxQqRR4qNbwQrmc2oxQ9KQqwe7y62pump": {
     "avg_trade_eur": 27.28,
-    "holders": 106,
-    "liquidity_eur": 1786.14,
+    "holders": 105,
+    "liquidity_eur": 1786.43,
     "marketcap_eur": 2068.92,
-    "ts": 1798735340.3760386,
-    "tx_per_min": 1.26,
+    "ts": 1798736668.2863607,
+    "tx_per_min": 1.23,
     "vol_mc_ratio": 14.4926
   },
   "D6Pcoq16aPjiVLaZnuNXFPvsWLkA9btuDVTvo8sYpump": {
@@ -30547,7 +30448,7 @@
     "holders": 3,
     "liquidity_eur": 355.96,
     "marketcap_eur": 1467.92,
-    "ts": 1798735366.8948174,
+    "ts": 1798736685.8344197,
     "tx_per_min": 0.14,
     "vol_mc_ratio": 0.2931
   },
@@ -30899,15 +30800,6 @@
     "ts": 1797261416.1839368,
     "tx_per_min": 25.43,
     "vol_mc_ratio": 3.0776
-  },
-  "DHp1bWEgMr4Mr2n11N8crV2nd7AFwoCrTdbBD5AEemPf": {
-    "avg_trade_eur": 19.88,
-    "holders": 2,
-    "liquidity_eur": 836758.02,
-    "marketcap_eur": 845350.46,
-    "ts": 1796144435.3867564,
-    "tx_per_min": 0.34,
-    "vol_mc_ratio": 0.0071
   },
   "DJFeyiU3h5tXHgvSqhM5uWzBVrUPaMD17GaRHYhdAray": {
     "holders": 42,
@@ -31653,15 +31545,6 @@
     "tx_per_min": 176.19,
     "vol_mc_ratio": 397.9768
   },
-  "DbdibSgZttDgXzqwGGSdpk1VsRvkAzfydaWGJ6eUpump": {
-    "avg_trade_eur": 24.41,
-    "holders": 488,
-    "liquidity_eur": 3977.67,
-    "marketcap_eur": 8083.37,
-    "ts": 1796144431.7861805,
-    "tx_per_min": 15.91,
-    "vol_mc_ratio": 12.3764
-  },
   "Dbmn3X1QzYGbcC9q6TvYtaLwGCW4Pn3RhJX6eDsVpump": {
     "avg_trade_eur": 29.59,
     "holders": 1746,
@@ -31753,13 +31636,13 @@
     "vol_mc_ratio": 40.8283
   },
   "De7FNJfwPnWECwDhfBG4GzNVdA6i1p4Zvh2whr3pump": {
-    "avg_trade_eur": 27.72,
-    "holders": 356,
-    "liquidity_eur": 4075.0,
-    "marketcap_eur": 12015.6,
-    "ts": 1798735311.836946,
-    "tx_per_min": 7.99,
-    "vol_mc_ratio": 6.1368
+    "avg_trade_eur": 27.57,
+    "holders": 347,
+    "liquidity_eur": 4003.41,
+    "marketcap_eur": 10499.96,
+    "ts": 1798736643.0393703,
+    "tx_per_min": 7.58,
+    "vol_mc_ratio": 7.0711
   },
   "De9F5YCk9ipJDJqqG736TFjeUmsfpmoQtoBcNxHkpump": {
     "holders": 6,
@@ -34110,6 +33993,15 @@
     "tx_per_min": 121.24,
     "vol_mc_ratio": 432.3349
   },
+  "EWsU1D2S1Z5Uba2UBY5ADS9NTmRtrAqenp15JJQZpump": {
+    "avg_trade_eur": 14.92,
+    "holders": 12019,
+    "liquidity_eur": 5845.87,
+    "marketcap_eur": 11722.94,
+    "ts": 1798736600.507197,
+    "tx_per_min": 155.56,
+    "vol_mc_ratio": 7.5776
+  },
   "EXbdgDduW3qE4icGqgva7ByjMFobtPhYBLjRFjXGpump": {
     "holders": 1,
     "liquidity_eur": 0.0,
@@ -34280,13 +34172,13 @@
     "vol_mc_ratio": 11.8513
   },
   "Ebyd4HZiSJ68L1A8EkQXxvGWdzDy4NiZ5neAfTDbit2U": {
-    "avg_trade_eur": 3.82,
-    "holders": 617,
-    "liquidity_eur": 2097.22,
-    "marketcap_eur": 4988.07,
-    "ts": 1798735376.0914936,
-    "tx_per_min": 1.68,
-    "vol_mc_ratio": 1.8498
+    "avg_trade_eur": 3.9,
+    "holders": 597,
+    "liquidity_eur": 1905.23,
+    "marketcap_eur": 4115.6,
+    "ts": 1798736691.4730349,
+    "tx_per_min": 1.72,
+    "vol_mc_ratio": 2.3444
   },
   "EcEdGVt61QTyhxMqkDMwBHE15NMWjKQPU2atpgzRpump": {
     "avg_trade_eur": 15.07,
@@ -34622,15 +34514,6 @@
     "tx_per_min": 0.23,
     "vol_mc_ratio": 2.3436
   },
-  "EmgVRdTdV4LLifw8MbGATdcVWP7r7ZeYsNd74qXmpump": {
-    "avg_trade_eur": 35.21,
-    "holders": 3,
-    "liquidity_eur": 1553.32,
-    "marketcap_eur": 2287.14,
-    "ts": 1796144447.9346476,
-    "tx_per_min": 0.08,
-    "vol_mc_ratio": 1.3549
-  },
   "EmyUmy7J3qwWUMVdVcR2LC6gSQCzZfL6kDd1oLvpump": {
     "avg_trade_eur": 1.25,
     "holders": 3,
@@ -34790,15 +34673,6 @@
     "ts": 1798049700.0462458,
     "tx_per_min": 8.52,
     "vol_mc_ratio": 4.8508
-  },
-  "EqMGN8exwmGMGhkyfj4P2KL7SxyNFPR1LJccpZwJpump": {
-    "avg_trade_eur": 2.8,
-    "holders": 74,
-    "liquidity_eur": 3525.89,
-    "marketcap_eur": 5787.9,
-    "ts": 1796144420.7090106,
-    "tx_per_min": 45.86,
-    "vol_mc_ratio": 2.6195
   },
   "EqRYhmre7h56vDL7dqFmKfTGGGEtMBsR8oL133topump": {
     "avg_trade_eur": 39.07,
@@ -35558,13 +35432,13 @@
     "vol_mc_ratio": 24.9252
   },
   "F7ZMmoVdxeGWg1ont2MW6WggMtHyM4RgzjjufLS8pump": {
-    "avg_trade_eur": 32.08,
-    "holders": 409,
-    "liquidity_eur": 4359.57,
-    "marketcap_eur": 14232.72,
-    "ts": 1798735293.3395133,
-    "tx_per_min": 9.68,
-    "vol_mc_ratio": 3.1846
+    "avg_trade_eur": 31.01,
+    "holders": 423,
+    "liquidity_eur": 4326.78,
+    "marketcap_eur": 13571.87,
+    "ts": 1798736628.79112,
+    "tx_per_min": 8.98,
+    "vol_mc_ratio": 3.4501
   },
   "F7eRWkWd3oz1gsRNebynNsqY6917FrQe8kLNAdn9pump": {
     "avg_trade_eur": 26.13,
@@ -35826,8 +35700,8 @@
     "holders": 6,
     "liquidity_eur": 25.6,
     "marketcap_eur": 6.65,
-    "ts": 1798735322.5704536,
-    "tx_per_min": 0.69,
+    "ts": 1798736650.1982954,
+    "tx_per_min": 0.67,
     "vol_mc_ratio": 539.8234
   },
   "FDb8yi6J2kwJjj6SCwNDxLAcvhUn1VSqkMAMeXnGpump": {
@@ -35897,15 +35771,6 @@
     "ts": 1798176243.9460256,
     "tx_per_min": 41.18,
     "vol_mc_ratio": 59.5324
-  },
-  "FF2VDBkM61ahMspg7CCMsq5f3ZC4PCqpHvLakixQpump": {
-    "avg_trade_eur": 31.99,
-    "holders": 383,
-    "liquidity_eur": 3110.29,
-    "marketcap_eur": 4875.4,
-    "ts": 1796144419.5073047,
-    "tx_per_min": 28.45,
-    "vol_mc_ratio": 21.2438
   },
   "FFDqKkCEACkzRNHSj9TEQHzzJnbJSs2hiYuGoC3HeJtU": {
     "avg_trade_eur": 29.71,
@@ -36408,13 +36273,13 @@
     "vol_mc_ratio": 1.6857
   },
   "FUUFzuqYG1X3aoTMTip57YuwpzfaJuVjwZWbMNZrnV8h": {
-    "avg_trade_eur": 15.69,
-    "holders": 311,
-    "liquidity_eur": 1355.21,
-    "marketcap_eur": 710.09,
-    "ts": 1798735282.113223,
-    "tx_per_min": 12.41,
-    "vol_mc_ratio": 19.1736
+    "avg_trade_eur": 15.39,
+    "holders": 303,
+    "liquidity_eur": 1317.94,
+    "marketcap_eur": 655.96,
+    "ts": 1798736615.6600428,
+    "tx_per_min": 9.64,
+    "vol_mc_ratio": 20.8578
   },
   "FVpnErubNXiTNuc6jFVJNiipA6pk1XitxqEWndwg16CY": {
     "avg_trade_eur": 60.58,
@@ -36599,15 +36464,6 @@
     "tx_per_min": 6.69,
     "vol_mc_ratio": 5.1178
   },
-  "Fb1PSWSuAzXQ7WhptrtAhK2tuaJKZJmpMfJx2GMKU5J6": {
-    "avg_trade_eur": 32.45,
-    "holders": 660,
-    "liquidity_eur": 6388.3,
-    "marketcap_eur": 11970.64,
-    "ts": 1796144418.3083339,
-    "tx_per_min": 25.3,
-    "vol_mc_ratio": 4.8855
-  },
   "FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump": {
     "avg_trade_eur": 24.97,
     "holders": 1989,
@@ -36760,13 +36616,13 @@
     "vol_mc_ratio": 0.5516
   },
   "FfGgRpgRwCyrRj4NUyuGmqVum7ZHCvzgTZoKRRpqpump": {
-    "avg_trade_eur": 18.79,
-    "holders": 2633,
-    "liquidity_eur": 4464.07,
-    "marketcap_eur": 7000.0,
-    "ts": 1798735353.5567076,
-    "tx_per_min": 16.52,
-    "vol_mc_ratio": 52.6428
+    "avg_trade_eur": 18.78,
+    "holders": 2627,
+    "liquidity_eur": 4279.61,
+    "marketcap_eur": 6531.19,
+    "ts": 1798736676.3118517,
+    "tx_per_min": 16.23,
+    "vol_mc_ratio": 56.4391
   },
   "FfUwB9z2kvEWfLXf4bpJYR1WnePuin2Mh8mgi4YVCALL": {
     "avg_trade_eur": 22.76,
@@ -36776,15 +36632,6 @@
     "ts": 1796783496.0711544,
     "tx_per_min": 88.89,
     "vol_mc_ratio": 10.929
-  },
-  "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat": {
-    "avg_trade_eur": 54.81,
-    "holders": 4963,
-    "liquidity_eur": 88727.18,
-    "marketcap_eur": 276210.09,
-    "ts": 1796144472.033253,
-    "tx_per_min": 2.65,
-    "vol_mc_ratio": 0.7574
   },
   "FfyvE49zLkAHTu6ENVBzKDykBr8tQija34JeKvjapump": {
     "avg_trade_eur": 30.21,
@@ -37239,15 +37086,6 @@
     "ts": 1798229112.3022382,
     "tx_per_min": 2.28,
     "vol_mc_ratio": 2.0661
-  },
-  "Fs1Z4rraimWXwGDqnME3RwiMW1cq67S3cnaqXtgVpump": {
-    "avg_trade_eur": 3.34,
-    "holders": 39,
-    "liquidity_eur": 43.43,
-    "marketcap_eur": 39.45,
-    "ts": 1796144433.619436,
-    "tx_per_min": 2.34,
-    "vol_mc_ratio": 63.5193
   },
   "FsZ61DqK7wgHjm64tr4TdRTMiakK1kgPqqv9djcHpump": {
     "holders": 1,
@@ -38444,13 +38282,13 @@
     "vol_mc_ratio": 485.9298
   },
   "GJQTvsarYUKemGhUdwZfJiLPKbLaoSjrQbWciZrLpump": {
-    "avg_trade_eur": 26.33,
-    "holders": 727,
-    "liquidity_eur": 6604.67,
-    "marketcap_eur": 14800.0,
-    "ts": 1798735354.241473,
-    "tx_per_min": 3.14,
-    "vol_mc_ratio": 6.8007
+    "avg_trade_eur": 26.35,
+    "holders": 724,
+    "liquidity_eur": 6784.22,
+    "marketcap_eur": 15511.93,
+    "ts": 1798736677.833137,
+    "tx_per_min": 3.09,
+    "vol_mc_ratio": 6.5015
   },
   "GJdapjPKFEFQGLh81PWB3CBe5jvUv9xZcDGJM474pump": {
     "holders": 4,
@@ -39484,15 +39322,6 @@
     "tx_per_min": 23.44,
     "vol_mc_ratio": 48.3158
   },
-  "GioBf4w8CKrgVZBo3x5eriZi2eAtbzF3ZYyfL1jxdyXE": {
-    "avg_trade_eur": 29.92,
-    "holders": 111,
-    "liquidity_eur": 6691.25,
-    "marketcap_eur": 8943.12,
-    "ts": 1796144432.9872,
-    "tx_per_min": 1.37,
-    "vol_mc_ratio": 1.3682
-  },
   "GirgdLcMF6osr4dXR2FMp3MkV2zMP3ayFenkLwAfqEJ6": {
     "avg_trade_eur": 31.31,
     "holders": 39,
@@ -39745,12 +39574,12 @@
   },
   "GntEKXpUQeGSyViPAX2ym5bEYW3HTgtN92DZueFipump": {
     "avg_trade_eur": 7.98,
-    "holders": 267,
-    "liquidity_eur": 1308.47,
-    "marketcap_eur": 1244.04,
-    "ts": 1798735285.4738753,
-    "tx_per_min": 284.22,
-    "vol_mc_ratio": 168.9023
+    "holders": 265,
+    "liquidity_eur": 1163.95,
+    "marketcap_eur": 1112.84,
+    "ts": 1798736620.9558723,
+    "tx_per_min": 229.19,
+    "vol_mc_ratio": 188.8692
   },
   "GnvDE6CTwuKV16uasRTbkXGtCEoMavj4NgmvVnhapump": {
     "avg_trade_eur": 20.03,
@@ -39988,15 +39817,6 @@
     "tx_per_min": 27.65,
     "vol_mc_ratio": 22.7906
   },
-  "GtNgdEufqsoXaGBcefamqCA3VQkPS6D5rPXNV5Eppump": {
-    "avg_trade_eur": 24.48,
-    "holders": 312,
-    "liquidity_eur": 4980.5,
-    "marketcap_eur": 12389.32,
-    "ts": 1796144434.1881423,
-    "tx_per_min": 1.58,
-    "vol_mc_ratio": 1.3873
-  },
   "Gu1CMryCDwkACFnUFYjaCR9QtjvRSURDEPRak2q9pump": {
     "avg_trade_eur": 17.39,
     "holders": 435,
@@ -40043,13 +39863,13 @@
     "vol_mc_ratio": 0.0563
   },
   "GvJEVt7pCpoX13nSS4pm4wndbYfKahU7Q9zrLY9jpump": {
-    "avg_trade_eur": 56.62,
-    "holders": 969,
+    "avg_trade_eur": 56.59,
+    "holders": 970,
     "liquidity_eur": 127992.44,
     "marketcap_eur": 538349.54,
-    "ts": 1798735377.3531852,
+    "ts": 1798736694.882455,
     "tx_per_min": 0.09,
-    "vol_mc_ratio": 0.0143
+    "vol_mc_ratio": 0.014
   },
   "GvUCpWxdBvMR5vyT2zBUFyPQeTX2gQrnwjx5cf162QUs": {
     "avg_trade_eur": 51.55,
@@ -40198,15 +40018,6 @@
     "ts": 1796614266.769777,
     "tx_per_min": 71.83,
     "vol_mc_ratio": 12.9277
-  },
-  "GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump": {
-    "avg_trade_eur": 24.29,
-    "holders": 1095,
-    "liquidity_eur": 12976.68,
-    "marketcap_eur": 41698.17,
-    "ts": 1796144446.5607867,
-    "tx_per_min": 3.8,
-    "vol_mc_ratio": 2.0099
   },
   "Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump": {
     "avg_trade_eur": 18.73,
@@ -40681,13 +40492,13 @@
     "vol_mc_ratio": 1.6822
   },
   "HAuiDooGeJMcoWa7nmx7w1beJahkH7PnDkQvgv3Gpump": {
-    "avg_trade_eur": 30.77,
-    "holders": 300,
-    "liquidity_eur": 1633.06,
-    "marketcap_eur": 2030.13,
-    "ts": 1798735280.8748312,
-    "tx_per_min": 36.28,
-    "vol_mc_ratio": 29.3125
+    "avg_trade_eur": 30.55,
+    "holders": 273,
+    "liquidity_eur": 1607.25,
+    "marketcap_eur": 1882.15,
+    "ts": 1798736612.4486125,
+    "tx_per_min": 25.88,
+    "vol_mc_ratio": 31.7171
   },
   "HB1T6YA4zmpE4sqgKuGSXKZGVn5Asv1VKeL8fFhGpump": {
     "avg_trade_eur": 13.5,
@@ -41248,15 +41059,6 @@
     "ts": 1798029415.7079272,
     "tx_per_min": 10.16,
     "vol_mc_ratio": 7.8088
-  },
-  "HMmoYuxoLnRFybxC4eQcADPiTCF5DTBS9YQ7cQTB4fun": {
-    "avg_trade_eur": 28.78,
-    "holders": 220,
-    "liquidity_eur": 1708.45,
-    "marketcap_eur": 2073.82,
-    "ts": 1796144393.6576617,
-    "tx_per_min": 51.58,
-    "vol_mc_ratio": 18.5937
   },
   "HMtKRnSNNNytqjYrW46DbBD8pHhuD13osr5jMA6mpump": {
     "avg_trade_eur": 19.38,
@@ -42027,13 +41829,13 @@
     "vol_mc_ratio": 6.2833
   },
   "HeopnBMzG1T6WWDrTQu1P4jP2645TeNCCadb7npmpump": {
-    "avg_trade_eur": 38.97,
-    "holders": 342,
-    "liquidity_eur": 18725.85,
-    "marketcap_eur": 51031.19,
-    "ts": 1798735336.5272245,
-    "tx_per_min": 0.65,
-    "vol_mc_ratio": 0.3284
+    "avg_trade_eur": 38.98,
+    "holders": 339,
+    "liquidity_eur": 18405.75,
+    "marketcap_eur": 49489.91,
+    "ts": 1798736663.39764,
+    "tx_per_min": 0.64,
+    "vol_mc_ratio": 0.3426
   },
   "HetQEfqMkGmv5QxnCEysM89UJgUo6N2F5wSCFv6dpump": {
     "avg_trade_eur": 19.13,
@@ -43731,7 +43533,7 @@
     "holders": 2,
     "liquidity_eur": 1396.31,
     "marketcap_eur": 1738.15,
-    "ts": 1798735351.6792214,
+    "ts": 1798736672.312406,
     "vol_mc_ratio": 0.0348
   },
   "MJq6XHBxgPWmzUusfaiKt5oaRmZJGwBiDgXDSFf6QTh": {
@@ -44225,13 +44027,6 @@
     "tx_per_min": 13.5,
     "vol_mc_ratio": 31.2383
   },
-  "Ssr1zRufw4XguAqqFFJVzF3zxwN4wGHC3ygsY5Fpump": {
-    "holders": 1,
-    "liquidity_eur": 1497.32,
-    "marketcap_eur": 1882.87,
-    "ts": 1796144394.5342228,
-    "vol_mc_ratio": 0.0581
-  },
   "SwnpU4ztANka8exzF9p1eBz397hDjybsRefGakFxNGU": {
     "avg_trade_eur": 43.56,
     "holders": 820,
@@ -44371,6 +44166,15 @@
     "ts": 1796881275.5869296,
     "tx_per_min": 21.85,
     "vol_mc_ratio": 64.833
+  },
+  "VeHtdMYPqjJ3tXjpd5D6113FhMPpYponX4dUYfEJKny": {
+    "avg_trade_eur": 1.61,
+    "holders": 2,
+    "liquidity_eur": 33.5,
+    "marketcap_eur": 38.68,
+    "ts": 1798736605.7317872,
+    "tx_per_min": 0.16,
+    "vol_mc_ratio": 9.8344
   },
   "VjQMCgthmA9wjuSkGSGaahTQKtqPDzhtEFaofSspump": {
     "avg_trade_eur": 19.3,
@@ -44770,8 +44574,8 @@
     "holders": 3,
     "liquidity_eur": 11.97,
     "marketcap_eur": 7.25,
-    "ts": 1798735339.4594631,
-    "tx_per_min": 0.32,
+    "ts": 1798736666.85151,
+    "tx_per_min": 0.31,
     "vol_mc_ratio": 39.4481
   },
   "aS1gL4uRyW4TeB262K5ecAjWM5Th8pLuuGnaz7vFPYH": {
@@ -46228,13 +46032,13 @@
     "vol_mc_ratio": 33.7388
   },
   "sumsxd65ExxJQLGoha2QrmPqEh4nhr8hg3SuDpPpump": {
-    "avg_trade_eur": 23.32,
-    "holders": 2174,
-    "liquidity_eur": 5091.95,
-    "marketcap_eur": 8841.28,
-    "ts": 1798735289.3213675,
-    "tx_per_min": 111.36,
-    "vol_mc_ratio": 32.6928
+    "avg_trade_eur": 23.29,
+    "holders": 2067,
+    "liquidity_eur": 5049.26,
+    "marketcap_eur": 8723.85,
+    "ts": 1798736624.8493996,
+    "tx_per_min": 93.4,
+    "vol_mc_ratio": 33.3057
   },
   "svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump": {
     "avg_trade_eur": 44.43,
