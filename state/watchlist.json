@@ -2,25 +2,13 @@
   "96GQHCU6vBhgqzpv3ceYH1rdGMQFmJg6KwdSBimKgTWb": {
     "alert_ts": 1798812862.5244706,
     "entry_price_usd": 0.0008956,
-    "last_check": 1798814826.4339435,
-    "last_pct": -6.64,
-    "last_price": 0.0008361,
+    "last_check": 1798826359.2058957,
+    "last_pct": -32.56,
+    "last_price": 0.000604,
     "max_pct": 0.0,
     "max_pct_at": 1798812862.5244706,
     "notified": [],
-    "samples": 4,
+    "samples": 5,
     "symbol": "SHARP"
-  },
-  "HeopnBMzG1T6WWDrTQu1P4jP2645TeNCCadb7npmpump": {
-    "alert_ts": 1798773560.3436012,
-    "entry_price_usd": 0.0001094,
-    "last_check": 1798814826.4339435,
-    "last_pct": -7.4,
-    "last_price": 0.0001013,
-    "max_pct": 0.0,
-    "max_pct_at": 1798773560.3436012,
-    "notified": [],
-    "samples": 49,
-    "symbol": "LUNARIANS"
   }
 }
