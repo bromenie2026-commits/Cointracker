@@ -2,25 +2,25 @@
   "96GQHCU6vBhgqzpv3ceYH1rdGMQFmJg6KwdSBimKgTWb": {
     "alert_ts": 1798812862.5244706,
     "entry_price_usd": 0.0008956,
-    "last_check": 1798828760.627022,
-    "last_pct": -43.43,
-    "last_price": 0.0005066,
+    "last_check": 1798829361.764942,
+    "last_pct": -40.21,
+    "last_price": 0.0005355,
     "max_pct": 0.0,
     "max_pct_at": 1798812862.5244706,
     "notified": [],
-    "samples": 9,
+    "samples": 10,
     "symbol": "SHARP"
   },
   "DqX4jJvvEYX7VPaPsh5iUUyju8MAFB5fg2NUy5V2mfun": {
     "alert_ts": 1798827742.391629,
     "entry_price_usd": 4.994e-05,
-    "last_check": 1798828760.627022,
-    "last_pct": 15.3,
-    "last_price": 5.758e-05,
+    "last_check": 1798829361.764942,
+    "last_pct": 2.0,
+    "last_price": 5.094e-05,
     "max_pct": 15.74,
     "max_pct_at": 1798828159.4980073,
     "notified": [],
-    "samples": 2,
+    "samples": 3,
     "symbol": "KIRIGAMI"
   }
 }
