@@ -1,57 +1,28 @@
 {
-  "5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump": {
-    "alert_ts": 1798738024.7492514,
-    "entry_price_usd": 7.486e-05,
-    "last_check": 1798780700.2253027,
-    "last_pct": -51.0,
-    "last_price": 3.668e-05,
-    "max_pct": 31.69,
-    "max_pct_at": 1798742466.2227972,
-    "notified": [
-      30.0
-    ],
-    "samples": 59,
-    "symbol": "ZMASK"
-  },
-  "6EXswafTjeCoJ89Fcuu7Zhkq4NFuixWq2rmQibphpump": {
-    "alert_ts": 1798737937.5945914,
-    "entry_price_usd": 0.0001461,
-    "last_check": 1798780700.2253027,
-    "last_pct": -47.21,
-    "last_price": 7.712e-05,
-    "max_pct": 94.39,
-    "max_pct_at": 1798740316.4245727,
-    "notified": [
-      30.0,
-      50.0
-    ],
-    "samples": 59,
-    "symbol": "2027"
-  },
   "HeopnBMzG1T6WWDrTQu1P4jP2645TeNCCadb7npmpump": {
     "alert_ts": 1798773560.3436012,
     "entry_price_usd": 0.0001094,
-    "last_check": 1798780700.2253027,
+    "last_check": 1798781397.6059856,
     "last_pct": -1.28,
     "last_price": 0.000108,
     "max_pct": 0.0,
     "max_pct_at": 1798773560.3436012,
     "notified": [],
-    "samples": 11,
+    "samples": 12,
     "symbol": "LUNARIANS"
   },
   "R5SecZtQ6uNs6ueWymiHt3abS7P8uoHerMWpTV71Mkg": {
     "alert_ts": 1798751793.0879028,
     "entry_price_usd": 2.436e-05,
-    "last_check": 1798780700.2253027,
-    "last_pct": 9.03,
-    "last_price": 2.656e-05,
+    "last_check": 1798781397.6059856,
+    "last_pct": 9.28,
+    "last_price": 2.662e-05,
     "max_pct": 34.32,
     "max_pct_at": 1798756311.0851116,
     "notified": [
       30.0
     ],
-    "samples": 45,
+    "samples": 46,
     "symbol": "STOIC"
   }
 }
