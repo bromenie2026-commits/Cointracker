@@ -2,34 +2,37 @@
   "5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump": {
     "alert_ts": 1798834601.681351,
     "entry_price_usd": 7.24e-05,
+    "last_check": 1798835057.8216095,
+    "last_pct": -5.26,
+    "last_price": 6.859e-05,
     "max_pct": 0.0,
     "max_pct_at": 1798834601.681351,
     "notified": [],
-    "samples": 0,
+    "samples": 1,
     "symbol": "ZMASK"
   },
   "96GQHCU6vBhgqzpv3ceYH1rdGMQFmJg6KwdSBimKgTWb": {
     "alert_ts": 1798812862.5244706,
     "entry_price_usd": 0.0008956,
-    "last_check": 1798834029.8471456,
-    "last_pct": -43.1,
-    "last_price": 0.0005096,
+    "last_check": 1798835057.8216095,
+    "last_pct": -43.75,
+    "last_price": 0.0005038,
     "max_pct": 0.0,
     "max_pct_at": 1798812862.5244706,
     "notified": [],
-    "samples": 17,
+    "samples": 18,
     "symbol": "SHARP"
   },
   "DqX4jJvvEYX7VPaPsh5iUUyju8MAFB5fg2NUy5V2mfun": {
     "alert_ts": 1798827742.391629,
     "entry_price_usd": 4.994e-05,
-    "last_check": 1798834029.8471456,
-    "last_pct": -10.23,
-    "last_price": 4.483e-05,
+    "last_check": 1798835057.8216095,
+    "last_pct": 12.31,
+    "last_price": 5.609e-05,
     "max_pct": 15.74,
     "max_pct_at": 1798828159.4980073,
     "notified": [],
-    "samples": 10,
+    "samples": 11,
     "symbol": "KIRIGAMI"
   }
 }
